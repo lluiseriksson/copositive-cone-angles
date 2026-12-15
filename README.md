@@ -1,4 +1,4 @@
-# Maximal Angles of Acute Cone Sums, Exact Values for $\mathcal{COP}_4$ and $\mathcal{P}_5+\mathcal{N}_5$, and the Exact $n^{-1/8}$ Asymptotic Rate
+# Maximal Angles of Acute Cone Sums, Exact Values for $\mathcal{COP}_4$ and $\mathcal{P}_5+\mathcal{N}_5$, and the Exact $n^{-1/8}$ Asymptotic Order
 
 [![CI](https://github.com/lluiseriksson/copositive-cone-angles/actions/workflows/ci.yml/badge.svg)](https://github.com/lluiseriksson/copositive-cone-angles/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -7,9 +7,9 @@ Complete self-contained proof, zero-float algebraic certificates, high-precision
 
 ## Main Results
 
-1. **Universal Acute-Cone Sum Angle Theorem (Theorem 2.1, Corollary 2.3):** For any two nonzero acute convex cones $K_1, K_2$ in any real Hilbert space with maximal cross-cone cosine $c \in [0, 1)$ (supremal cross-cone angle at least $\pi/2$), $\theta_{\max}(K_1 + K_2) = \arccos(-c)$, proved by a single exact quadratic identity with a complete equality characterization and a sharp 3D non-acute counterexample.
+1. **Universal Acute-Cone Sum Angle Theorem (Theorem 2.1, Corollary 2.3):** For any two nonzero acute convex cones $K_1, K_2$ in any real inner-product space with maximal cross-cone cosine $c \in [0, 1)$ (supremal cross-cone angle at least $\pi/2$), $\theta_{\max}(K_1 + K_2) = \arccos(-c)$, proved by a single exact quadratic identity with a complete equality characterization and a sharp 3D non-acute counterexample.
    - Resolves the second question in Section 7 of Goldberg and Shaked-Monderer (2014) (and Section 3.3 of Berman, Duer, and Shaked-Monderer (2015)) for all $n \ge 2$: $\theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \gamma_n$.
-   - Determines $\theta_{\max}(\mathcal{COP}_4) = \frac{3\pi}{4}$, recovers Gourion's (2025) $\theta_{\max}(\mathcal{COP}_3) = \frac{3\pi}{4}$ with pure-pair rigidity in a few lines, and identifies $n = 4$ as the smallest dimension in which strictly mixed antipodal pairs $(P_2 \oplus N_2, N_2 \oplus P_2)$ appear.
+   - Determines $\theta_{\max}(\mathcal{COP}_4) = \frac{3\pi}{4}$, recovers Gourion's $\theta_{\max}(\mathcal{COP}_3) = \frac{3\pi}{4}$ with pure-pair rigidity in a few lines, and identifies $n = 4$ as the smallest dimension in which strictly mixed antipodal pairs $(P_2 \oplus \widetilde{N}_2, \widetilde{N}_2 \oplus P_2)$ (with $\norm{P_2} = \norm{\widetilde{N}_2} = 2$) appear.
 2. **Exact Value and Matrix Rigidity at $n = 5$ (Theorem 3.2, Corollary 3.3):** Via a $\mathbb{Q}[\sqrt{5}]$ cubic trace-duality certificate bypassing SNIEP non-convexity,
    $$\gamma_5 = \theta_{\max}(\mathcal{P}_5 + \mathcal{N}_5) = \arccos\!\left(-\frac{5 + \sqrt{5}}{10}\right) \approx 0.75751707\,\pi,$$
    attained uniquely up to scaling, permutation, and swapping by $(P_{C_5}, A(C_5))$, with no strictly mixed maximizers in $\mathcal{P}_5 + \mathcal{N}_5$.

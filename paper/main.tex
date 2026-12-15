@@ -39,7 +39,7 @@
 \newcommand{\ip}[2]{\langle #1, #2 \rangle}
 \newcommand{\norm}[1]{\|#1\|}
 
-\title{Maximal Angles of Acute Cone Sums, Exact Values for $\mathcal{COP}_4$ and $\mathcal{P}_5+\mathcal{N}_5$, and the Exact $n^{-1/8}$ Asymptotic Rate}
+\title{Maximal Angles of Acute Cone Sums, Exact Values for $\mathcal{COP}_4$ and $\mathcal{P}_5+\mathcal{N}_5$, and the Exact $n^{-1/8}$ Asymptotic Order}
 
 \author{Lluis Eriksson\\
 \small Independent Researcher, \"Ostersund, Sweden\\
@@ -52,8 +52,8 @@
 
 \begin{abstract}
 We resolve several open problems posed by Hiriart-Urruty and Seeger (2010), Goldberg and Shaked-Monderer (2014), and Berman, D\"ur, and Shaked-Monderer (2015) on the maximal angle of copositive and related matrix cones.
-First, we establish a universal acute-cone sum angle theorem valid in every real Hilbert space: for any two nonzero acute convex cones $K_1, K_2$ whose supremal cross-cone angle is at least $\frac{\pi}{2}$ (i.e., $c := \sup_{p \in K_1 \setminus \{0\},\, n \in K_2 \setminus \{0\}} (-\ip{p}{n}/(\norm{p}\norm{n})) \in [0, 1)$), the maximal angle of the Minkowski sum $K_1 + K_2$ equals $\arccos(-c)$, proved by a single exact quadratic identity with a complete equality characterization and a sharp three-dimensional counterexample showing that acuteness cannot be dropped.
-Applied to the self-dual cones $\mathcal{P}_n$ (positive semidefinite) and $\mathcal{N}_n$ (entrywise nonnegative symmetric), this resolves the second question in Section~7 of Goldberg and Shaked-Monderer (2014) (and Section~3.3 of Berman, D\"ur, and Shaked-Monderer (2015)) for all $n \ge 2$ by proving $\theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \gamma_n$, yields the exact value $\theta_{\max}(\mathcal{COP}_4) = \frac{3\pi}{4}$, recovers Gourion's (2025) theorem $\theta_{\max}(\mathcal{COP}_3) = \frac{3\pi}{4}$ together with pure-pair rigidity in a few lines, and identifies $n = 4$ as the smallest dimension in which strictly mixed antipodal pairs appear.
+First, we establish a universal acute-cone sum angle theorem valid in every real inner-product space: for any two nonzero acute convex cones $K_1, K_2$ whose supremal cross-cone angle is at least $\frac{\pi}{2}$ (i.e., $c := \sup_{p \in K_1 \setminus \{0\},\, n \in K_2 \setminus \{0\}} (-\ip{p}{n}/(\norm{p}\norm{n})) \in [0, 1)$), the maximal angle of the Minkowski sum $K_1 + K_2$ equals $\arccos(-c)$, proved by a single exact quadratic identity with a complete equality characterization and a sharp three-dimensional counterexample showing that acuteness cannot be dropped.
+Applied to the self-dual cones $\mathcal{P}_n$ (positive semidefinite) and $\mathcal{N}_n$ (entrywise nonnegative symmetric), this resolves the second question in Section~7 of Goldberg and Shaked-Monderer (2014) (and Section~3.3 of Berman, D\"ur, and Shaked-Monderer (2015)) for all $n \ge 2$ by proving $\theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \gamma_n$, yields the exact value $\theta_{\max}(\mathcal{COP}_4) = \frac{3\pi}{4}$, recovers Gourion's theorem $\theta_{\max}(\mathcal{COP}_3) = \frac{3\pi}{4}$ together with pure-pair rigidity in a few lines, and identifies $n = 4$ as the smallest dimension in which strictly mixed antipodal pairs appear.
 
 Second, bypassing the non-convexity of the trace-zero symmetric nonnegative inverse eigenvalue problem, we introduce a cubic trace-duality certificate using only $\Tr(N) \ge 0$ and $\Tr(N^3) \ge 0$ to determine the exact order-five constant
 \[
@@ -61,7 +61,7 @@ Second, bypassing the non-convexity of the trace-zero symmetric nonnegative inve
 \]
 attained uniquely (up to positive scaling, permutation, and swapping) by the $5$-cycle pair $(P_{C_5}, A(C_5))$, with no strictly mixed maximizers in $\mathcal{P}_5 + \mathcal{N}_5$.
 Third, we construct explicit rank-one completely positive ($\mathcal{CP}_5$) factorizations of both dual KKT multipliers at $(P_{C_5}, A(C_5))$, proving that $(P_{C_5}, A(C_5))$ is a strict global Nash equilibrium (critical) pair of the full copositive cone $\mathcal{COP}_5$: $\angle(A(C_5), \mathcal{COP}_5) = \angle(P_{C_5}, \mathcal{COP}_5) = \gamma_5$.
-Fourth, extending cubic trace duality to arbitrary dimension $n \ge 2$, we prove the universal finite-$n$ bound $1 - \cos^2 \gamma_n \ge \bigl(1 + \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n-2}}\bigr)^{-1}$, which matches Goldberg and Shaked-Monderer's generalized-quadrangle construction $GQ(q, q^2)$ in exponent and pins down the exact asymptotic convergence rate
+Fourth, extending cubic trace duality to arbitrary dimension $n \ge 2$, we prove the universal finite-$n$ bound $1 - \cos^2 \gamma_n \ge \bigl(1 + \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n-2}}\bigr)^{-1}$, which matches Goldberg and Shaked-Monderer's generalized-quadrangle construction $GQ(q, q^2)$ in exponent and pins down the exact asymptotic order $\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \Theta(n^{-1/8})$ with the leading constant bracketed within $6.8\%$:
 \[
 \frac{2}{3^{3/8}} \le \liminf_{n \to \infty} n^{1/8}\bigl(\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n)\bigr) \le \limsup_{n \to \infty} n^{1/8}\bigl(\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n)\bigr) \le \sqrt{2},
 \]
@@ -76,7 +76,7 @@ All algebraic, inner-product, cubic-duality, $\mathcal{CP}_5$-factorization, cop
 \section{Introduction}
 \label{sec:intro}
 
-Let $\mathcal{H}$ be a real Hilbert space with inner product $\ip{\cdot}{\cdot}$ and norm $\norm{x} = \sqrt{\ip{x}{x}}$. Following the angular theory of convex cones developed by Iusem and Seeger~\cite{IusemSeeger2005} and Seeger and Sossa~\cite{SeegerSossa2016}, for any convex cone $K \subset \mathcal{H}$ containing nonzero elements (not necessarily closed), the \emph{maximal angle} of $K$ is defined by the supremum
+Let $\mathcal{H}$ be a real inner-product space with inner product $\ip{\cdot}{\cdot}$ and norm $\norm{x} = \sqrt{\ip{x}{x}}$. Following the angular theory of convex cones developed by Iusem and Seeger~\cite{IusemSeeger2005} and Seeger and Sossa~\cite{SeegerSossa2016}, for any convex cone $K \subset \mathcal{H}$ containing nonzero elements (not necessarily closed), the \emph{maximal angle} of $K$ is defined by the supremum
 \[
 \theta_{\max}(K) := \sup_{x, y \in K \setminus \{0\}} \arccos\!\left(\frac{\ip{x}{y}}{\norm{x}\norm{y}}\right) \in [0, \pi].
 \]
@@ -95,7 +95,7 @@ Both $\Pn$ and $\Nn$ are self-dual ($\Pn^* = \Pn$, $\Nn^* = \Nn$) and therefore 
 \]
 By a classical theorem of Diananda~\cite{Diananda1962}, $\COPn = \SPNn$ for $n \le 4$, whereas $\SPNn \subsetneq \COPn$ for all $n \ge 5$, with the Horn matrix providing the standard separating example at $n = 5$ and Hildebrand~\cite{Hildebrand2012} classifying all extreme rays of $\mathcal{COP}_5 \setminus \mathcal{SPN}_5$.
 
-In their foundational variational study of copositive matrices, Hiriart-Urruty and Seeger~\cite{HiriartUrrutySeeger2010} proved that $\theta_{\max}(\mathcal{COP}_2) = \frac{3\pi}{4}$ (attained uniquely up to positive scaling by $P_2 = \bigl(\begin{smallmatrix} 1 & -1 \\ -1 & 1 \end{smallmatrix}\bigr)$ and $N_2 = \bigl(\begin{smallmatrix} 0 & 1 \\ 1 & 0 \end{smallmatrix}\bigr)$) and tentatively conjectured~\cite[Remark~6.18]{HiriartUrrutySeeger2010} that $\theta_{\max}(\COPn) = \frac{3\pi}{4}$ for all $n \ge 2$.
+In their foundational variational study of copositive matrices, Hiriart-Urruty and Seeger~\cite{HiriartUrrutySeeger2010} proved that $\theta_{\max}(\mathcal{COP}_2) = \frac{3\pi}{4}$ (attained uniquely up to positive scaling by the equal-norm pair $P_2 = \bigl(\begin{smallmatrix} 1 & -1 \\ -1 & 1 \end{smallmatrix}\bigr)$ and $\widetilde{N}_2 = \bigl(\begin{smallmatrix} 0 & \sqrt{2} \\ \sqrt{2} & 0 \end{smallmatrix}\bigr)$, with $\norm{P_2} = \norm{\widetilde{N}_2} = 2$) and tentatively conjectured~\cite[Remark~6.18]{HiriartUrrutySeeger2010} that $\theta_{\max}(\COPn) = \frac{3\pi}{4}$ for all $n \ge 2$.
 Goldberg and Shaked-Monderer~\cite{GoldbergShakedMonderer2014} disproved this conjecture by introducing the maximal cross-cone angle
 \[
 \gamma_n := \max_{P \in \Pn \setminus \{0\},\; N \in \Nn \setminus \{0\}} \angle(P, N),
@@ -115,20 +115,20 @@ Recently, Gourion~\cite{Gourion2025} proved $\theta_{\max}(\mathcal{COP}_3) = \f
 
 \subsection{Summary of Main Results}
 
-This paper resolves all of the problems listed above through two unified mechanisms: a single Hilbert-space quadratic identity for acute cone sums, and a cubic trace-duality method over symmetric nonnegative spectra that bypasses SNIEP realizability altogether.
+This paper resolves problem~(1) in full, resolves problems~(2) and~(3) through order $n = 5$ (except $\theta_{\max}(\mathcal{COP}_5)$ itself, which remains open), and determines the exact asymptotic exponent of $\pi - \gamma_n$ as $n \to \infty$, via two unified mechanisms: a single inner-product-space quadratic identity for acute cone sums, and a cubic trace-duality method over symmetric nonnegative spectra that bypasses SNIEP realizability altogether.
 
 \begin{enumerate}[leftmargin=2em,itemsep=4pt]
 \item \textbf{Universal Acute-Cone Sum Angle Theorem (Theorem~\ref{thm:acute-sum}, Corollary~\ref{cor:spn-cop4}).}
-For any two nonzero acute convex cones $K_1, K_2$ in any real Hilbert space $\mathcal{H}$ with maximal cross-cone cosine $c := \sup_{p \in K_1 \setminus \{0\},\, n \in K_2 \setminus \{0\}} \frac{-\ip{p}{n}}{\norm{p}\norm{n}} \in [0, 1)$ (i.e., cross-cone supremal angle in $[\frac{\pi}{2}, \pi)$), we prove $\theta_{\max}(K_1 + K_2) = \arccos(-c)$ via an exact one-line quadratic identity, characterize all maximizing pairs, and construct an explicit pointed three-dimensional counterexample showing that acuteness is essential.
+For any two nonzero acute convex cones $K_1, K_2$ in any real inner-product space $\mathcal{H}$ with maximal cross-cone cosine $c := \sup_{p \in K_1 \setminus \{0\},\, n \in K_2 \setminus \{0\}} \frac{-\ip{p}{n}}{\norm{p}\norm{n}} \in [0, 1)$ (i.e., cross-cone supremal angle in $[\frac{\pi}{2}, \pi)$), we prove $\theta_{\max}(K_1 + K_2) = \arccos(-c)$ via an exact one-line quadratic identity, characterize all maximizing pairs, and construct an explicit pointed three-dimensional counterexample showing that acuteness is essential.
 As immediate consequences:
 \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
 \item $\theta_{\max}(\Pn + \Nn) = \gamma_n$ for \emph{all} $n \ge 2$, settling the second question in~\cite[Section~7, Remark~2]{GoldbergShakedMonderer2014} and~\cite[Section~3.3]{BermanDurShakedMonderer2015};
 \item $\theta_{\max}(\mathcal{COP}_2) = \theta_{\max}(\mathcal{COP}_3) = \theta_{\max}(\mathcal{COP}_4) = \frac{3\pi}{4}$;
-\item every antipodal pair in $\mathcal{COP}_3$ is pure (giving a short conceptual proof of Gourion's~\cite{Gourion2025} classification), whereas $n = 4$ is the smallest dimension in which strictly mixed antipodal pairs $(P_2 \oplus N_2, N_2 \oplus P_2) \in (\mathcal{COP}_4 \setminus (\mathcal{P}_4 \cup \mathcal{N}_4))^2$ arise.
+\item every antipodal pair in $\mathcal{COP}_3$ is pure (giving a short conceptual proof of Gourion's~\cite{Gourion2025} classification), whereas $n = 4$ is the smallest dimension in which strictly mixed antipodal pairs $(P_2 \oplus \widetilde{N}_2, \widetilde{N}_2 \oplus P_2) \in (\mathcal{COP}_4 \setminus (\mathcal{P}_4 \cup \mathcal{N}_4))^2$ arise (with $\norm{P_2} = \norm{\widetilde{N}_2} = 2$).
 \end{itemize}
 
 \item \textbf{Exact Resolution and Rigidity at $n = 5$ (Theorem~\ref{thm:gamma5}, Corollary~\ref{cor:spn5-rigidity}).}
-After proving a four-line small-inertia lemma showing that $\angle(N, \Pn) \le \frac{3\pi}{4}$ whenever $n_+(N) \le 2$ or $n_-(N) \le 1$ (recovering $\gamma_2 = \gamma_3 = \gamma_4 = \frac{3\pi}{4}$ without SNIEP), we establish an exact $\Q[\sqrt{5}]$ cubic duality identity using only $\Tr(N) \ge 0$ and $\Tr(N^3) \ge 0$ to prove
+After proving a short small-inertia lemma showing that $\angle(N, \Pn) \le \frac{3\pi}{4}$ whenever $n_+(N) \le 2$ or $n_-(N) \le 1$ (recovering $\gamma_2 = \gamma_3 = \gamma_4 = \frac{3\pi}{4}$ without SNIEP), we establish an exact $\Q[\sqrt{5}]$ cubic duality identity using only $\Tr(N) \ge 0$ and $\Tr(N^3) \ge 0$ to prove
 \[
 \gamma_5 = \theta_{\max}(\mathcal{P}_5 + \mathcal{N}_5) = \arccos\!\left(-\frac{5+\sqrt{5}}{10}\right) \approx 0.75751707\,\pi.
 \]
@@ -141,12 +141,12 @@ Setting $X_0 = P_{C_5}/\norm{P_{C_5}}$, $Y_0 = A(C_5)/\norm{A(C_5)}$, and $c_5 =
 \]
 attained uniquely in $\mathcal{COP}_5$ by $P_{C_5}$ and $A(C_5)$, respectively.
 
-\item \textbf{Exact $n^{-1/8}$ Asymptotic Convergence Rate (Theorem~\ref{thm:asymptotic}).}
+\item \textbf{Exact $n^{-1/8}$ Asymptotic Order (Theorem~\ref{thm:asymptotic}).}
 Using only $\Tr(N) \ge 0$, $\Tr(N^3) \ge 0$, Cauchy-Schwarz, and the polynomial weighted AM-GM identity $27(u+v)^4 - 256 u^3 v = (u - 3v)^2(27u^2 + 14uv + 3v^2) \ge 0$, we prove for every $n \ge 2$ and every $N \in \Nn \setminus \{0\}$ that
 \[
 \frac{\norm{N_-}^2}{\norm{N_+}^2} \le \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n-2}}, \qquad 1 - \cos^2 \gamma_n \ge \frac{1}{1 + \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n-2}}}.
 \]
-Combined with the generalized-quadrangle family $GQ(q, q^2)$ and prime-gap density, this pins down the exact convergence rate $\pi - \theta_{\max}(\Pn + \Nn) = \pi - \gamma_n = \Theta(n^{-1/8})$ with tight asymptotic constants:
+Combined with the generalized-quadrangle family $GQ(q, q^2)$ and prime-gap density, this pins down the exact asymptotic order $\pi - \theta_{\max}(\Pn + \Nn) = \pi - \gamma_n = \Theta(n^{-1/8})$ with tight asymptotic constants:
 \[
 \frac{2}{3^{3/8}} \le \liminf_{n \to \infty} n^{1/8}(\pi - \gamma_n) \le \limsup_{n \to \infty} n^{1/8}(\pi - \gamma_n) \le \sqrt{2},
 \]
@@ -163,11 +163,11 @@ showing that weighted graphs strictly outperform the Petersen graph already at $
 \section{The Universal Acute-Cone Sum Angle Theorem}
 \label{sec:acute-sum}
 
-We begin in complete generality over any real Hilbert space $\mathcal{H}$. While Iusem and Seeger~\cite{IusemSeeger2005} and Seeger and Sossa~\cite{SeegerSossa2016} developed variational characterizations of maximal and critical angles for individual cones and pairs of cones, the following exact quadratic identity shows that the maximal angle of the Minkowski sum of two acute cones is controlled completely by their cross-cone angle whenever the latter is at least $\frac{\pi}{2}$.
+We begin in complete generality over any real inner-product space $\mathcal{H}$ (completeness is not needed). While Iusem and Seeger~\cite{IusemSeeger2005} and Seeger and Sossa~\cite{SeegerSossa2016} developed variational characterizations of maximal and critical angles for individual cones and pairs of cones, the following exact quadratic identity shows that the maximal angle of the Minkowski sum of two acute cones is controlled completely by their cross-cone angle whenever the latter is at least $\frac{\pi}{2}$.
 
 \begin{theorem}[Universal Acute-Cone Sum Angle Theorem]
 \label{thm:acute-sum}
-Let $\mathcal{H}$ be a real Hilbert space and let $K_1, K_2 \subset \mathcal{H}$ be nonzero acute convex cones (not necessarily closed), meaning that $K_i \ne \{0\}$, $K_i + K_i \subseteq K_i$, $\R_+ K_i \subseteq K_i$, and $\ip{u}{v} \ge 0$ for all $u, v \in K_i$ ($i = 1, 2$). Define
+Let $\mathcal{H}$ be a real inner-product space and let $K_1, K_2 \subset \mathcal{H}$ be nonzero acute convex cones (not necessarily closed), meaning that $K_i \ne \{0\}$, $K_i + K_i \subseteq K_i$, $\R_+ K_i \subseteq K_i$, and $\ip{u}{v} \ge 0$ for all $u, v \in K_i$ ($i = 1, 2$). Define
 \[
 c := \sup_{\substack{p \in K_1 \setminus \{0\} \\ n \in K_2 \setminus \{0\}}} \frac{-\ip{p}{n}}{\norm{p}\norm{n}}.
 \]
@@ -245,16 +245,16 @@ Thus $\theta_{\max}(K_1 + K_2)$ strictly exceeds both $\theta_{\max}(K_1)$ and $
 \item For every integer $n \ge 2$, $\theta_{\max}(\Pn + \Nn) = \gamma_n$.
 \item $\theta_{\max}(\mathcal{COP}_2) = \theta_{\max}(\mathcal{COP}_3) = \theta_{\max}(\mathcal{COP}_4) = \frac{3\pi}{4}$.
 \item Every antipodal pair $(X, Y)$ of $\mathcal{COP}_3$ is pure, i.e., $(X, Y) \in (\mathcal{P}_3 \times \mathcal{N}_3) \cup (\mathcal{N}_3 \times \mathcal{P}_3)$.
-\item In dimension $n = 4$, strictly mixed antipodal pairs exist: with $P_2 = \bigl(\begin{smallmatrix} 1 & -1 \\ -1 & 1 \end{smallmatrix}\bigr)$ and $N_2 = \bigl(\begin{smallmatrix} 0 & \sqrt{2} \\ \sqrt{2} & 0 \end{smallmatrix}\bigr)$, for every $t \in (0, 1)$ the matrices
+\item In dimension $n = 4$, strictly mixed antipodal pairs exist: with $P_2 = \bigl(\begin{smallmatrix} 1 & -1 \\ -1 & 1 \end{smallmatrix}\bigr)$ and $\widetilde{N}_2 = \bigl(\begin{smallmatrix} 0 & \sqrt{2} \\ \sqrt{2} & 0 \end{smallmatrix}\bigr)$, for every $t \in (0, 1)$ the matrices
 \[
-X_t := \sqrt{t}\, P_2 \oplus \sqrt{1-t}\, N_2, \qquad Y_t := \sqrt{t}\, N_2 \oplus \sqrt{1-t}\, P_2
+X_t := \sqrt{t}\, P_2 \oplus \sqrt{1-t}\, \widetilde{N}_2, \qquad Y_t := \sqrt{t}\, \widetilde{N}_2 \oplus \sqrt{1-t}\, P_2
 \]
 belong to $\mathcal{COP}_4 \setminus (\mathcal{P}_4 \cup \mathcal{N}_4)$ and satisfy $\angle(X_t, Y_t) = \frac{3\pi}{4}$.
 \end{enumerate}
 \end{corollary}
 
 \begin{proof}
-(a) In $(\Sn, \ip{\cdot}{\cdot})$, both $\Pn$ and $\Nn$ are self-dual closed convex cones, hence acute. Since $\Pn + \Nn \subseteq \COPn$ is pointed, $\gamma_n < \pi$, so $c = -\cos \gamma_n \in [0, 1)$. Theorem~\ref{thm:acute-sum} directly yields $\theta_{\max}(\Pn + \Nn) = \gamma_n$.
+(a) In $(\Sn, \ip{\cdot}{\cdot})$, both $\Pn$ and $\Nn$ are self-dual nonzero closed convex cones, hence acute. For every $n \ge 2$, the coordinate matrices $E_{11} \in \Pn \setminus \{0\}$ and $E_{22} \in \Nn \setminus \{0\}$ satisfy $\ip{E_{11}}{E_{22}} = 0$, so $\gamma_n \ge \frac{\pi}{2}$ (indeed $\gamma_n \ge \frac{3\pi}{4}$ by $K_2 \oplus 0_{n-2}$). Since $\Pn + \Nn \subseteq \COPn$ is pointed, $\gamma_n < \pi$, so $c = -\cos \gamma_n \in [0, 1)$. Theorem~\ref{thm:acute-sum} directly yields $\theta_{\max}(\Pn + \Nn) = \gamma_n$.
 
 (b) By Diananda's theorem~\cite{Diananda1962}, $\COPn = \Pn + \Nn$ for $n \in \{2, 3, 4\}$, and by Lemma~\ref{lem:small-inertia} below (or~\cite[Theorem~3]{GoldbergShakedMonderer2014}), $\gamma_2 = \gamma_3 = \gamma_4 = \frac{3\pi}{4}$. Combining these with (a) gives $\theta_{\max}(\COPn) = \frac{3\pi}{4}$ for $n \in \{2, 3, 4\}$.
 
@@ -266,18 +266,33 @@ Hence $p_1 = \mu_1 (e_1 - e_3)(e_1 - e_3)^T$ and $p_2 = \mu_2 (e_1 - e_2)(e_1 - 
 This gives $\ip{p_1}{p_2} = \mu_1 \mu_2 \ip{e_1 - e_3}{e_1 - e_2}^2 = \mu_1 \mu_2 > 0$, contradicting $\ip{p_1}{p_2} = 0$.
 Thus at least one of $n_1, n_2$ vanishes; by Theorem~\ref{thm:acute-sum}(ii)--(iii), $n_1 = 0 \implies p_2 = 0$ (so $X \in \mathcal{P}_3, Y \in \mathcal{N}_3$) and $n_2 = 0 \implies p_1 = 0$ (so $X \in \mathcal{N}_3, Y \in \mathcal{P}_3$).
 
-(d) Direct calculation gives $\norm{P_2}^2 = \norm{N_2}^2 = 4$, $\ip{P_2}{N_2} = -2\sqrt{2}$, hence $\norm{X_t}^2 = \norm{Y_t}^2 = 4$, $\ip{X_t}{Y_t} = -2\sqrt{2}$, and $\ip{X_t}{Y_t}/(\norm{X_t}\norm{Y_t}) = -1/\sqrt{2}$. For $t \in (0, 1)$, both $X_t$ and $Y_t$ have a negative off-diagonal entry ($-\sqrt{t}$ or $-\sqrt{1-t}$) and a negative eigenvalue ($-\sqrt{2(1-t)}$ or $-\sqrt{2t}$), so neither belongs to $\mathcal{P}_4$ or $\mathcal{N}_4$.
+(d) Direct calculation gives $\norm{P_2}^2 = \norm{\widetilde{N}_2}^2 = 4$, $\ip{P_2}{\widetilde{N}_2} = -2\sqrt{2}$, hence $\norm{X_t}^2 = \norm{Y_t}^2 = 4$, $\ip{X_t}{Y_t} = -2\sqrt{2}$, and $\ip{X_t}{Y_t}/(\norm{X_t}\norm{Y_t}) = -1/\sqrt{2}$. For $t \in (0, 1)$, both $X_t$ and $Y_t$ have a negative off-diagonal entry ($-\sqrt{t}$ or $-\sqrt{1-t}$) and a negative eigenvalue ($-\sqrt{2(1-t)}$ or $-\sqrt{2t}$), so neither belongs to $\mathcal{P}_4$ or $\mathcal{N}_4$.
 \end{proof}
 
 \section{Exact Resolution and Rigidity of \texorpdfstring{$\gamma_5$}{gamma\_5} via Cubic Trace Duality}
 \label{sec:gamma5}
 
-Recall from~\cite[Proposition~2]{GoldbergShakedMonderer2014} that for every $N \in \Nn \setminus \Pn$ with spectral decomposition $N = N_+ - N_-$ ($N_+, N_- \in \Pn$, $\ip{N_+}{N_-} = 0$, $N_- \ne 0$), the unique positive semidefinite matrix (up to positive scaling) forming the maximal angle with $N$ is $P = N_- = (-N)_+$, yielding $\angle(N, \Pn) = \arccos(-\norm{N_-}/\norm{N}) \in (\frac{\pi}{2}, \pi)$ and
+For self-containedness, we first recall the exact characterization of the furthest positive semidefinite matrix from a given symmetric matrix~\cite[Proposition~2]{GoldbergShakedMonderer2014}.
+
+\begin{proposition}[{\cite[Proposition~2]{GoldbergShakedMonderer2014}}]
+\label{prop:furthest-psd}
+Let $A \in \Sn \setminus \Pn$ have spectral decomposition $A = A_+ - A_-$ with $A_+, A_- \in \Pn$, $\ip{A_+}{A_-} = 0$, and $A_- \ne 0$. Then $\angle(A, \Pn) = \angle(A, A_-) = \arccos(-\norm{A_-}/\norm{A}) \in (\frac{\pi}{2}, \pi)$, so
 \begin{equation}
 \label{eq:spectral-cos2}
-\cos^2 \angle(N, \Pn) = \frac{\norm{N_-}^2}{\norm{N}^2} = \frac{\norm{N_-}^2}{\norm{N_+}^2 + \norm{N_-}^2}.
+\cos^2 \angle(A, \Pn) = \frac{\norm{A_-}^2}{\norm{A}^2} = \frac{\norm{A_-}^2}{\norm{A_+}^2 + \norm{A_-}^2}.
 \end{equation}
-(By contrast, if $N \in \Nn \cap \Pn$, then acuteness of $\Pn$ immediately gives $\angle(N, \Pn) \le \frac{\pi}{2} < \frac{3\pi}{4}$.)
+Moreover, $A_-$ is the unique matrix in $\Pn$ (up to positive scaling) forming this maximal angle with $A$.
+\end{proposition}
+
+\begin{proof}
+For every $X \in \Pn \setminus \{0\}$, acuteness of $\Pn$ gives $\ip{A_+}{X} \ge 0$, whence Cauchy-Schwarz yields
+\[
+\frac{\ip{A}{X}}{\norm{A}\norm{X}} = \frac{\ip{A_+}{X} - \ip{A_-}{X}}{\norm{A}\norm{X}} \ge -\frac{\ip{A_-}{X}}{\norm{A}\norm{X}} \ge -\frac{\norm{A_-}}{\norm{A}} = \frac{\ip{A}{A_-}}{\norm{A}\norm{A_-}},
+\]
+with equality if and only if $X$ is a positive scalar multiple of $A_-$ (and then $\ip{A_+}{A_-} = 0$ holds automatically).
+\end{proof}
+
+By contrast, if $N \in \Nn \cap \Pn$, then acuteness of $\Pn$ immediately gives $\angle(N, \Pn) \le \frac{\pi}{2} < \frac{3\pi}{4}$.
 For $N \in \Nn \setminus \Pn$, by the Perron-Frobenius theorem its largest eigenvalue $\lambda_1(N)$ is strictly positive and satisfies $|\lambda_i(N)| \le \lambda_1(N)$ for all $i = 1, \dots, n$. Normalizing by $\lambda_1(N) = 1$, write the positive eigenvalues of $N$ as $1 = x_1 \ge x_2 \ge \dots \ge x_{n_+} > 0$ and the negative eigenvalues as $-y_1 \le -y_2 \le \dots \le -y_{n_-} < 0$ (so $1 \ge y_1 \ge \dots \ge y_{n_-} > 0$, $n_- \ge 1$, and $n_+ + n_- \le n$). Because every entry of $N$ is nonnegative, every odd power $N^{2k+1}$ has nonnegative diagonal, giving in particular the two fundamental trace constraints
 \begin{equation}
 \label{eq:trace-1-3}
@@ -285,7 +300,7 @@ For $N \in \Nn \setminus \Pn$, by the Perron-Frobenius theorem its largest eigen
 \Tr(N^3) = 1 + \sum_{i=2}^{n_+} x_i^3 - \sum_{j=1}^{n_-} y_j^3 \ge 0.
 \end{equation}
 
-We first record a four-line universal lemma showing that small positive or negative inertia can never exceed $\frac{3\pi}{4}$.
+We next record a universal small-inertia lemma showing that $n_+ \le 2$ or $n_- \le 1$ can never exceed $\frac{3\pi}{4}$.
 
 \begin{lemma}[Small-Inertia Lemma]
 \label{lem:small-inertia}
@@ -462,12 +477,12 @@ Now let $H \in \mathcal{COP}_5$ be any unit matrix ($\norm{H} = 1$). Because $Y_
 with equality if and only if $\ip{H}{X_0} = 1$ (and $\ip{H}{M_2} = 0$), i.e., $H = X_0$. Symmetrically, $X_0 + c_5 Y_0 = \frac{1}{5\norm{P_5}} M_1 \in \mathcal{CP}_5$ yields $\ip{H}{X_0} \ge -c_5$ with equality if and only if $H = Y_0$. This proves~\eqref{eq:cop5-nash} and global uniqueness of each best response in $\mathcal{COP}_5$.
 \end{proof}
 
-\section{The Exact \texorpdfstring{$n^{-1/8}$}{n\textasciicircum(-1/8)} Asymptotic Convergence Rate}
+\section{The Exact \texorpdfstring{$n^{-1/8}$}{n\textasciicircum(-1/8)} Asymptotic Order}
 \label{sec:asymptotic}
 
-Goldberg and Shaked-Monderer~\cite{GoldbergShakedMonderer2014} proved $\lim_{n \to \infty} \gamma_n = \pi$ via collinearity graphs of generalized quadrangles $GQ(q, q^2)$, without establishing a matching lower bound on $\pi - \gamma_n$. We now show that cubic trace duality yields an elementary universal finite-$n$ bound matching $GQ(q, q^2)$ in exponent and pinning down the asymptotic constant to within $6.8\%$.
+Goldberg and Shaked-Monderer~\cite{GoldbergShakedMonderer2014} proved $\lim_{n \to \infty} \gamma_n = \pi$ via collinearity graphs of generalized quadrangles $GQ(q, q^2)$, without establishing a matching lower bound on $\pi - \gamma_n$. We now show that cubic trace duality yields an elementary universal finite-$n$ bound matching $GQ(q, q^2)$ in exponent and pinning down the leading asymptotic constant to within $6.8\%$.
 
-\begin{theorem}[Finite-$n$ Cubic Bound and Exact $n^{-1/8}$ Asymptotic Rate]
+\begin{theorem}[Finite-$n$ Cubic Bound and Exact $n^{-1/8}$ Asymptotic Order]
 \label{thm:asymptotic}
 \leavevmode
 \begin{enumerate}[label=(\alph*),leftmargin=2em,itemsep=3pt]
@@ -482,12 +497,12 @@ and consequently
 \cos^2 \gamma_n \le \frac{\sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n - 2}}}{1 + \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n - 2}}}, \qquad
 1 - \cos^2 \gamma_n \ge \frac{1}{1 + \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n - 2}}}.
 \end{equation}
-\item \textbf{Exact asymptotic rate.} As $n \to \infty$, $\pi - \theta_{\max}(\Pn + \Nn) = \pi - \gamma_n = \Theta(n^{-1/8})$, with
+\item \textbf{Exact asymptotic order.} As $n \to \infty$, $\pi - \theta_{\max}(\Pn + \Nn) = \pi - \gamma_n = \Theta(n^{-1/8})$, with
 \begin{equation}
 \label{eq:asymptotic-constants}
 \frac{2}{3^{3/8}} \le \liminf_{n \to \infty} n^{1/8}(\pi - \gamma_n) \le \limsup_{n \to \infty} n^{1/8}(\pi - \gamma_n) \le \sqrt{2},
 \end{equation}
-where $2 / 3^{3/8} \approx 1.324676$, $\sqrt{2} \approx 1.414214$, and the ratio of upper to lower constant is $3^{3/8}/\sqrt{2} \approx 1.06759$. Moreover, for every $n \ge 27$, Bertrand's postulate gives the explicit non-asymptotic upper bound $\pi - \gamma_n \le \arcsin\!\bigl(\sqrt{2\,q_n}/(q_n + 1)\bigr)$ with $q_n \ge \frac{1}{2}\bigl((n - 1)^{1/4} - 1\bigr)$.
+where $2 / 3^{3/8} \approx 1.324676$, $\sqrt{2} \approx 1.414214$, and the ratio of upper to lower constant is $3^{3/8}/\sqrt{2} \approx 1.06759$. Moreover, for every $n \ge 27$, Bertrand's postulate yields a prime $\tilde{q}_n \ge \frac{1}{2}\bigl((n - 1)^{1/4} - 1\bigr)$ with $(\tilde{q}_n + 1)(\tilde{q}_n^3 + 1) \le n$, giving the explicit non-asymptotic upper bound $\pi - \gamma_n \le \arcsin\!\bigl(\sqrt{2\,\tilde{q}_n}/(\tilde{q}_n + 1)\bigr)$.
 \end{enumerate}
 \end{theorem}
 
@@ -542,11 +557,11 @@ For the upper bound on $\pi - \gamma_n$, recall from~\cite[Section~6]{GoldbergSh
 \cos^2 \gamma_{n_q} \ge \frac{m_\tau \tau^2}{n_q k} = \frac{q^2 + 1}{(q + 1)^2} = 1 - \frac{2q}{(q + 1)^2}.
 \]
 Thus $1 - \cos^2 \gamma_{n_q} \le \frac{2q}{(q + 1)^2}$, so $\pi - \gamma_{n_q} \le \arcsin\!\bigl(\frac{\sqrt{2q}}{q+1}\bigr)$.
-For any $n \ge 27$, let $q_n$ be the largest prime satisfying $(q_n + 1)(q_n^3 + 1) \le n$. Since $\gamma_n$ is non-decreasing in $n$, $\pi - \gamma_n \le \pi - \gamma_{n_{q_n}} \le \arcsin\!\bigl(\frac{\sqrt{2 q_n}}{q_n + 1}\bigr)$. By the Prime Number Theorem, consecutive primes satisfy $p_{k+1}/p_k \to 1$, whence $q_n / n^{1/4} \to 1$ as $n \to \infty$ and therefore
+For any $n \ge 27$, let $q_n$ be the largest prime satisfying $(q_n + 1)(q_n^3 + 1) \le n$. Note that the sequence $\{\gamma_n\}$ is non-decreasing in $n$ because zero-padding $(N, P) \mapsto (N \oplus 0, P \oplus 0)$ embeds $\Nn \times \Pn$ isometrically into $\mathcal{N}_{n+1} \times \mathcal{P}_{n+1}$. Therefore $\pi - \gamma_n \le \pi - \gamma_{n_{q_n}} \le \arcsin\!\bigl(\frac{\sqrt{2 q_n}}{q_n + 1}\bigr)$. By the Prime Number Theorem, consecutive primes satisfy $p_{k+1}/p_k \to 1$, whence $q_n / n^{1/4} \to 1$ as $n \to \infty$ and therefore
 \[
 \limsup_{n \to \infty} n^{1/8}(\pi - \gamma_n) \le \lim_{n \to \infty} n^{1/8} \arcsin\!\left(\frac{\sqrt{2 q_n}}{q_n + 1}\right) = \sqrt{2}.
 \]
-For an explicit non-asymptotic bound valid for all $n \ge 27$: when $27 \le n \le 81$, taking $q_n = 2$ gives $(2+1)(2^3+1) = 27 \le n$ and $q_n = 2 > \frac{80^{1/4} - 1}{2} \ge \frac{(n-1)^{1/4} - 1}{2}$. When $n \ge 82$, let $M := \lfloor (n-1)^{1/4} - 1 \rfloor \ge 2$; then $(M+1)(M^3+1) \le (M+1)^4 \le n - 1 < n$. Setting $k := \lfloor M/2 \rfloor \ge 1$, Bertrand's postulate yields a prime $q_n$ with $k < q_n \le 2k \le M$, so $q_n \ge \lfloor M/2 \rfloor + 1 \ge \frac{M+1}{2} > \frac{(n-1)^{1/4} - 1}{2}$.
+For an explicit non-asymptotic bound valid for all $n \ge 27$: when $27 \le n \le 81$, taking $\tilde{q}_n = 2$ gives $(2+1)(2^3+1) = 27 \le n$ and $\tilde{q}_n = 2 > \frac{80^{1/4} - 1}{2} \ge \frac{(n-1)^{1/4} - 1}{2}$. When $n \ge 82$, let $M := \lfloor (n-1)^{1/4} - 1 \rfloor \ge 2$; then $(M+1)(M^3+1) \le (M+1)^4 \le n - 1 < n$. Setting $k := \lfloor M/2 \rfloor \ge 1$, Bertrand's postulate yields a prime $\tilde{q}_n$ with $k < \tilde{q}_n \le 2k \le M$, so $\tilde{q}_n \ge \lfloor M/2 \rfloor + 1 \ge \frac{M+1}{2} > \frac{(n-1)^{1/4} - 1}{2}$ and $n_{\tilde{q}_n} \le n$, whence $\pi - \gamma_n \le \pi - \gamma_{n_{\tilde{q}_n}} \le \arcsin\!\bigl(\sqrt{2\,\tilde{q}_n}/(\tilde{q}_n + 1)\bigr)$ (and note that since $q_n \ge \tilde{q}_n \ge 2$ and $\sqrt{2q}/(q+1)$ is strictly decreasing for $q \ge 1$, the bound holds a fortiori with $q_n$).
 \end{proof}
 
 \section{Small-Dimension Landscape: \texorpdfstring{$n = 6$}{n=6} Ceiling and Weighted M\"obius Ladder \texorpdfstring{$M_8$}{M\_8}}
@@ -578,7 +593,7 @@ In particular, even the rational witness $w = \frac{13}{20}$ yields $\cos^2 \ang
 
 \begin{proof}
 (a) Let $N \in \mathcal{N}_6 \setminus \mathcal{P}_6$, normalized with $\lambda_1(N) = 1$. By Lemma~\ref{lem:small-inertia}, any signature with $n_+ \le 2$ or $n_- \le 1$ has $\cos^2 \angle(N, \mathcal{P}_6) \le \frac{1}{2} < \frac{8}{15}$. The remaining signatures at $n = 6$ (with $n_+ \ge 3$, $n_- \ge 2$, and $n_+ + n_- \le 6$) are $(4, 2)$, $(3, 3)$, and the degenerate signature $(3, 2)$ (with one zero eigenvalue), which is covered immediately by setting $x_4 = 0$ in the $(4, 2)$ identity below (or directly by Theorem~\ref{thm:gamma5}, since $\rho_5 = \frac{3+\sqrt{5}}{10} < \frac{8}{15}$).
-In both cases, set $c_6 = \frac{8}{15}$, $\alpha_6 = \frac{8}{45}$, and $\beta_6 = \frac{8}{27}$, and observe the exact rational univariate identities
+In both cases, set $\rho_6 = \frac{8}{15}$, $\alpha_6 = \frac{8}{45}$, and $\beta_6 = \frac{8}{27}$, and observe the exact rational univariate identities
 \begin{align*}
 \frac{8}{15} x^2 - \frac{8}{45} x - \frac{8}{27} x^3 &= -\frac{56}{3375} + \frac{8}{3375}(7 - 5x)(5x - 1)^2, \\
 -\frac{7}{15} y^2 + \frac{8}{45} y + \frac{8}{27} y^3 &= -\frac{16}{3375} + \frac{1}{3375}(40y + 1)(5y - 4)^2.
@@ -619,7 +634,7 @@ $n$ & $\gamma_n = \theta_{\max}(\Pn + \Nn)$ & $\theta_{\max}(\COPn)$ & Witness /
 \midrule
 $2$ & $\frac{3\pi}{4} = 0.75\pi$ & $\frac{3\pi}{4}$ & $K_2$~\cite{HiriartUrrutySeeger2010} \\
 $3$ & $\frac{3\pi}{4}$ (pure pairs only) & $\frac{3\pi}{4}$ & Cor.~\ref{cor:spn-cop4} (cf.~\cite{Gourion2025}) \\
-$4$ & $\frac{3\pi}{4}$ (mixed pairs exist) & $\frac{3\pi}{4}$ & Cor.~\ref{cor:spn-cop4}, $P_2 \oplus N_2$ \\
+$4$ & $\frac{3\pi}{4}$ (mixed pairs exist) & $\frac{3\pi}{4}$ & Cor.~\ref{cor:spn-cop4}, $P_2 \oplus \widetilde{N}_2$ \\
 $5$ & $\arccos\bigl(-\frac{5+\sqrt{5}}{10}\bigr) \approx 0.757517\pi$ & $\ge \gamma_5$ (strict Nash pair) & Thms.~\ref{thm:gamma5}, \ref{thm:cp5-nash}, $C_5$ \\
 $6$ & $[\gamma_5,\, \arccos(-\sqrt{8/15})] \subseteq [0.7575\pi, 0.7607\pi]$ & $\ge \gamma_6$ & Thm.~\ref{thm:n6-m8}(a) \\
 $8$ & $\ge \arccos\bigl(-\sqrt{\frac{7+\sqrt{25-16\sqrt{2}}}{16}}\bigr) \approx 0.760757\pi > \gamma_6$ & $\ge \gamma_8$ & Thm.~\ref{thm:n6-m8}(b), $M_8(w_*)$ \\
@@ -631,7 +646,7 @@ $\infty$ & $\pi - \gamma_n \in \bigl[\frac{2}{3^{3/8}}-o(1),\, \sqrt{2}+o(1)\big
 \section{Formal Verification and Reproducibility}
 \label{sec:verification}
 
-To maximize auditability while maintaining strict honesty regarding formalization scope, our results are backed by a three-layer public MIT-licensed artifact repository (\url{https://github.com/lluiseriksson/copositive-cone-angles}, tag \texttt{v1.1.0}):
+To maximize auditability while maintaining strict honesty regarding formalization scope, our results are backed by a three-layer public MIT-licensed artifact repository (\url{https://github.com/lluiseriksson/copositive-cone-angles}, tag \texttt{v1.2.0}):
 
 \begin{enumerate}[leftmargin=2em,itemsep=3pt]
 \item \textbf{Layer 1 (Zero-Float Exact Algebraic Verifier, \texttt{python/verify\_zero\_float.py}).}
@@ -643,7 +658,8 @@ Built with \texttt{-DwarningAsError=true}, zero external dependencies (no Mathli
 \end{enumerate}
 
 \begin{remark}[Transparent Scope of Machine Verification]
-The Lean~4.36.0 library formally proves (over an arbitrary ordered field $\alpha$, arbitrary abstract inner-product space $V$, arbitrary finite eigenvalue lists \texttt{xs, ys : List} $\alpha$, and arbitrary $5 \times 5$ copositive matrices \texttt{IsCopositive5 H}) every algebraic, Hilbert-space, cubic-duality, $\mathcal{CP}_5$-factorization, global Nash copositive-duality inequality (\texttt{cp5\_global\_nash\_bounds}), parametric mixed $\mathcal{COP}_4$ maximizer (\texttt{cop4\_mixed\_maximizer}), and finite-list polynomial core of Theorems~\ref{thm:acute-sum}--\ref{thm:n6-m8}.
+The Lean~4.36.0 library formally proves (over an arbitrary ordered field $\alpha$, arbitrary abstract inner-product space $V$, arbitrary finite eigenvalue lists \texttt{xs, ys : List} $\alpha$, and arbitrary $5 \times 5$ copositive matrices \texttt{IsCopositive5 H}) every algebraic, inner-product, cubic-duality, $\mathcal{CP}_5$-factorization, global Nash copositive-duality inequality (\texttt{cp5\_global\_nash\_bounds}), and finite-list polynomial core of Theorems~\ref{thm:acute-sum}--\ref{thm:n6-m8}.
+In particular, \texttt{acute\_cone\_sum\_quadratic\_bound} and \texttt{acute\_cone\_sum\_cosine\_sq\_bound} take the cross-cone quadratic inequality $Q_c(p, n) \ge 0$ directly as hypothesis \texttt{hcross} rather than formalizing a real supremum, and \texttt{cop4\_mixed\_maximizer} formally verifies the parametric Frobenius norm and inner-product algebra for $(a P_2 \oplus b \widetilde{N}_2, a \widetilde{N}_2 \oplus b P_2)$ while non-membership in $\mathcal{P}_4 \cup \mathcal{N}_4$ is proved in the text.
 Standard analytic and matrix-theoretic bridge ingredients used in the paper prose, specifically the spectral theorem for real symmetric matrices, Perron-Frobenius spectral radius bounds $|\lambda_i| \le \lambda_1$, Diananda's $n \le 4$ decomposition $\COPn = \SPNn$, monotonicity of $\arccos$ and $\arcsin$, Cauchy-Schwarz equality uniqueness in Theorem~\ref{thm:cp5-nash}, the Prime Number Theorem and Bertrand's postulate in Theorem~\ref{thm:asymptotic}(b), and the classification of triangle-free $5$-vertex graphs in Theorem~\ref{thm:gamma5}, are proved in the manuscript text and are not re-formalized from first principles in Pure-Init Lean~4.
 \end{remark}
 
@@ -699,7 +715,8 @@ arXiv:1307.7519.
 \bibitem{Gourion2025}
 D.~Gourion,
 \emph{The maximal angle between $3 \times 3$ copositive matrices},
-Optimization Letters \textbf{19} (2025).
+Optimization Letters \textbf{20} (2026), no.~3, 595--609,
+doi:10.1007/s11590-025-02254-w, arXiv:2501.03773.
 
 \bibitem{Hildebrand2012}
 R.~Hildebrand,
@@ -729,7 +746,8 @@ Linear Algebra and its Applications \textbf{434} (2011), 1000--1017.
 \bibitem{YuZhang2025}
 G.~Yu and Q.~Zhang,
 \emph{The angular spectrum of the $3 \times 3$ copositive cone},
-Electronic Journal of Linear Algebra \textbf{41} (2025).
+Electronic Journal of Linear Algebra \textbf{41} (2025), 122--141,
+doi:10.13001/ela.2025.8551.
 
 \end{thebibliography}
 }
