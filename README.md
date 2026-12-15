@@ -7,9 +7,9 @@ Complete self-contained proof, zero-float algebraic certificates, high-precision
 
 ## Main Results
 
-1. **Universal Acute-Cone Sum Angle Theorem (Theorem 2.1, Corollary 2.3):** For any two acute convex cones $K_1, K_2$ in any real Hilbert space with maximal cross-cone cosine $c \in [0, 1)$, $\theta_{\max}(K_1 + K_2) = \arccos(-c)$, proved by a single exact quadratic identity with a complete equality characterization and a sharp 3D non-acute counterexample.
-   - Resolves Question 2 of Goldberg and Shaked-Monderer (2014) for all $n \ge 2$: $\theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \gamma_n$.
-   - Determines $\theta_{\max}(\mathcal{COP}_4) = \frac{3\pi}{4}$, recovers Gourion's (2025) $\theta_{\max}(\mathcal{COP}_3) = \frac{3\pi}{4}$ with pure-pair rigidity in a few lines, and identifies $n = 4$ as the exact threshold where strictly mixed antipodal pairs $(P_2 \oplus N_2, N_2 \oplus P_2)$ appear.
+1. **Universal Acute-Cone Sum Angle Theorem (Theorem 2.1, Corollary 2.3):** For any two nonzero acute convex cones $K_1, K_2$ in any real Hilbert space with maximal cross-cone cosine $c \in [0, 1)$ (supremal cross-cone angle at least $\pi/2$), $\theta_{\max}(K_1 + K_2) = \arccos(-c)$, proved by a single exact quadratic identity with a complete equality characterization and a sharp 3D non-acute counterexample.
+   - Resolves the second question in Section 7 of Goldberg and Shaked-Monderer (2014) (and Section 3.3 of Berman, Duer, and Shaked-Monderer (2015)) for all $n \ge 2$: $\theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \gamma_n$.
+   - Determines $\theta_{\max}(\mathcal{COP}_4) = \frac{3\pi}{4}$, recovers Gourion's (2025) $\theta_{\max}(\mathcal{COP}_3) = \frac{3\pi}{4}$ with pure-pair rigidity in a few lines, and identifies $n = 4$ as the smallest dimension in which strictly mixed antipodal pairs $(P_2 \oplus N_2, N_2 \oplus P_2)$ appear.
 2. **Exact Value and Matrix Rigidity at $n = 5$ (Theorem 3.2, Corollary 3.3):** Via a $\mathbb{Q}[\sqrt{5}]$ cubic trace-duality certificate bypassing SNIEP non-convexity,
    $$\gamma_5 = \theta_{\max}(\mathcal{P}_5 + \mathcal{N}_5) = \arccos\!\left(-\frac{5 + \sqrt{5}}{10}\right) \approx 0.75751707\,\pi,$$
    attained uniquely up to scaling, permutation, and swapping by $(P_{C_5}, A(C_5))$, with no strictly mixed maximizers in $\mathcal{P}_5 + \mathcal{N}_5$.
@@ -23,7 +23,7 @@ Complete self-contained proof, zero-float algebraic certificates, high-precision
 
 - **Layer 1 (`python/verify_zero_float.py`):** Zero-float (`AST=(0,0,0)`) exact verifier over $\mathbb{Q}$, $\mathbb{Q}[\sqrt{5}]$, and $\mathbb{Q}[\sqrt{2}]$ emitting deterministic `artifacts/certificates.json`.
 - **Layer 2 (`tests/test_copositive_angles.py`):** 11 `pytest -W error` tests with 60- to 80-digit `mpmath`, randomized $\mathcal{SPN}_n$ and asymmetric Hildebrand $\mathcal{COP}_5$ ray stress tests, and negative controls.
-- **Layer 3 (`lean/CopositiveAngles/`):** Standalone Pure-Init Lean 4.36.0 formalization (`-DwarningAsError=true`, `0 sorry`, `0 native_decide`, 25 audited main theorems in `lean/AuditAxioms.lean`, standard axioms `[propext, Classical.choice, Quot.sound]` only).
+- **Layer 3 (`lean/CopositiveAngles/`):** Standalone Pure-Init Lean 4.36.0 formalization (`-DwarningAsError=true`, `0 sorry`, `0 native_decide`, 26 audited main theorems in `lean/AuditAxioms.lean`, standard axioms `[propext, Classical.choice, Quot.sound]` only).
 - **Layer 4 (`paper/main.tex`, `paper/main.pdf`):** Complete self-contained LaTeX manuscript (0 warnings, 0 overfull boxes).
 
 ## Reproducing All Checks

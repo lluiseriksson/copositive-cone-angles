@@ -204,5 +204,112 @@ theorem cp5_kkt_criticality_in_cop5 {s5 : α} (hs5_pos : (0 : α) < s5) (hs5 : s
     have hm2 := mul_nonneg_of_nonneg (by grind : (0 : α) ≤ 3 - s5) ho_nn
     grind
 
+/-- Frobenius Cauchy-Schwarz on 5x5 matrices (zero roots!): `(matIp5 X Y)^2 <= matIp5 X X * matIp5 Y Y`. -/
+theorem matIp5_cauchy_schwarz (X Y : Mat5 α) :
+    (matIp5 X Y) ^ 2 ≤ matIp5 X X * matIp5 Y Y := by
+  -- Use nonnegativity of `matIp5 (t*X - Y) (t*X - Y) >= 0` for `t = matIp5 X Y / matIp5 X X`, or direct sum of squares!
+  have hnorm_nn : ∀ Z : Mat5 α, (0 : α) ≤ matIp5 Z Z := by
+    intro Z
+    unfold matIp5 sum5
+    have hsq : ∀ i j : Fin 5, (0 : α) ≤ Z i j * Z i j := fun i j => by have := sq_nonneg (Z i j); grind
+    have hrow : ∀ i : Fin 5, (0 : α) ≤
+        Z i ⟨0, by decide⟩ * Z i ⟨0, by decide⟩ + Z i ⟨1, by decide⟩ * Z i ⟨1, by decide⟩ +
+        Z i ⟨2, by decide⟩ * Z i ⟨2, by decide⟩ + Z i ⟨3, by decide⟩ * Z i ⟨3, by decide⟩ +
+        Z i ⟨4, by decide⟩ * Z i ⟨4, by decide⟩ := by
+      intro i
+      have := hsq i ⟨0, by decide⟩; have := hsq i ⟨1, by decide⟩
+      have := hsq i ⟨2, by decide⟩; have := hsq i ⟨3, by decide⟩; have := hsq i ⟨4, by decide⟩
+      grind
+    have := hrow ⟨0, by decide⟩; have := hrow ⟨1, by decide⟩
+    have := hrow ⟨2, by decide⟩; have := hrow ⟨3, by decide⟩; have := hrow ⟨4, by decide⟩
+    grind
+  by_cases hX0 : matIp5 X X = 0
+  · -- If matIp5 X X = 0, then every entry X i j = 0, so matIp5 X Y = 0!
+    have hentry0 : ∀ i j : Fin 5, X i j = 0 := by
+      have hsq : ∀ i j : Fin 5, (0 : α) ≤ X i j * X i j := fun i j => by have := sq_nonneg (X i j); grind
+      have hsum : (sum5 fun i => sum5 fun j => X i j * X i j) = 0 := hX0
+      have hrow_nn : ∀ i : Fin 5, (0 : α) ≤ sum5 fun j => X i j * X i j := by
+        intro i; unfold sum5
+        have := hsq i ⟨0, by decide⟩; have := hsq i ⟨1, by decide⟩
+        have := hsq i ⟨2, by decide⟩; have := hsq i ⟨3, by decide⟩; have := hsq i ⟨4, by decide⟩
+        grind
+      have hrow0 : ∀ i : Fin 5, (sum5 fun j => X i j * X i j) = 0 := by
+        have hsum5 : (sum5 fun j => X ⟨0, by decide⟩ j * X ⟨0, by decide⟩ j) +
+            (sum5 fun j => X ⟨1, by decide⟩ j * X ⟨1, by decide⟩ j) +
+            (sum5 fun j => X ⟨2, by decide⟩ j * X ⟨2, by decide⟩ j) +
+            (sum5 fun j => X ⟨3, by decide⟩ j * X ⟨3, by decide⟩ j) +
+            (sum5 fun j => X ⟨4, by decide⟩ j * X ⟨4, by decide⟩ j) = 0 := hsum
+        have r0 := hrow_nn ⟨0, by decide⟩; have r1 := hrow_nn ⟨1, by decide⟩
+        have r2 := hrow_nn ⟨2, by decide⟩; have r3 := hrow_nn ⟨3, by decide⟩; have r4 := hrow_nn ⟨4, by decide⟩
+        apply forall_fin5 <;> grind
+      intro i j
+      have hr := hrow0 i
+      unfold sum5 at hr
+      have c0 := hsq i ⟨0, by decide⟩; have c1 := hsq i ⟨1, by decide⟩
+      have c2 := hsq i ⟨2, by decide⟩; have c3 := hsq i ⟨3, by decide⟩; have c4 := hsq i ⟨4, by decide⟩
+      have hsq0 : X i j * X i j = 0 := by
+        revert j; apply forall_fin5 <;> grind
+      by_cases hne : X i j = 0
+      · exact hne
+      · exfalso; have := sq_pos_of_ne_zero hne; grind
+    have hip0 : matIp5 X Y = 0 := by
+      unfold matIp5 sum5
+      simp [hentry0]
+      grind
+    rw [hip0, hX0]; grind
+  · have hXpos : (0 : α) < matIp5 X X := by have := hnorm_nn X; grind
+    let t := matIp5 X Y / matIp5 X X
+    let Z : Mat5 α := fun i j => t * X i j - Y i j
+    have hZ : (0 : α) ≤ matIp5 Z Z := hnorm_nn Z
+    have hexp : matIp5 Z Z = t ^ 2 * matIp5 X X - 2 * t * matIp5 X Y + matIp5 Y Y := by
+      unfold Z matIp5 sum5; grind
+    rw [hexp] at hZ
+    have hmul := mul_nonneg_of_nonneg (by grind : (0 : α) ≤ matIp5 X X) hZ
+    have ht_eq : t * matIp5 X X = matIp5 X Y := div_mul_cancel_of_ne_zero hX0
+    have hsimp : matIp5 X X * (t ^ 2 * matIp5 X X - 2 * t * matIp5 X Y + matIp5 Y Y) =
+        (t * matIp5 X X) ^ 2 - 2 * (t * matIp5 X X) * matIp5 X Y + matIp5 X X * matIp5 Y Y := by
+      grind
+    rw [ht_eq] at hsimp
+    rw [hsimp] at hmul
+    grind
+
+/-- L3 Global Nash Equilibrium Theorem in COP_5 (zero roots!):
+    For EVERY copositive matrix `H in COP_5`:
+    (1) If `<H, A_5> <= 0`, then `<H, A_5>^2 <= ((3+s5)/10) * ||H||^2 * ||A_5||^2`;
+    (2) If `<H, P_5> <= 0`, then `<H, P_5>^2 <= ((3+s5)/10) * ||H||^2 * ||P_5||^2`. -/
+theorem cp5_global_nash_bounds {s5 : α} (hs5_pos : (0 : α) < s5) (hs5 : s5 ^ 2 = 5)
+    (H : Mat5 α) (hH : IsCopositive5 H) :
+    let c0 := (3 + s5) / 10
+    (matIp5 H A5 ≤ 0 → (matIp5 H A5) ^ 2 ≤ c0 * matIp5 H H * matIp5 A5 (A5 : Mat5 α)) ∧
+    (matIp5 H (P5 s5) ≤ 0 → (matIp5 H (P5 s5)) ^ 2 ≤ c0 * matIp5 H H * matIp5 (P5 s5) (P5 s5)) := by
+  have ⟨hM1, hM2⟩ := cp5_kkt_criticality_in_cop5 hs5_pos hs5 H hH
+  have ⟨_, _, hA2, hP2, _⟩ := c5_spectral_projector_identities (α := α) hs5
+  let c0 := (3 + s5) / 10
+  have hM1_lin : matIp5 H (M1_target s5) = 5 * (matIp5 H (P5 s5) + c0 * matIp5 H A5) := by
+    unfold M1_target matIp5 sum5; grind
+  have hM2_lin : matIp5 H (M2_target s5) = 10 * (matIp5 H A5 + matIp5 H (P5 s5)) := by
+    unfold M2_target matIp5 sum5; grind
+  constructor
+  · intro hHA_le
+    have hle : -(matIp5 H A5) ≤ matIp5 H (P5 s5) := by grind
+    have hsq1 : (matIp5 H A5) ^ 2 ≤ (matIp5 H (P5 s5)) ^ 2 := by
+      have h := sq_le_sq_of_le_nonneg (by grind : (0 : α) ≤ -(matIp5 H A5)) hle
+      grind
+    have hcs := matIp5_cauchy_schwarz H (P5 s5)
+    rw [hP2] at hcs
+    rw [hA2]
+    grind
+  · intro hHP_le
+    have hle : -(matIp5 H (P5 s5)) ≤ c0 * matIp5 H A5 := by grind
+    have hsq1 : (matIp5 H (P5 s5)) ^ 2 ≤ (c0 * matIp5 H A5) ^ 2 := by
+      have h := sq_le_sq_of_le_nonneg (by grind : (0 : α) ≤ -(matIp5 H (P5 s5))) hle
+      grind
+    have hcs := matIp5_cauchy_schwarz H A5
+    rw [hA2] at hcs
+    have hc0_sq : (0 : α) ≤ c0 ^ 2 := sq_nonneg c0
+    have hmul := mul_le_mul_nonneg_left hcs hc0_sq
+    rw [hP2]
+    grind
+
 end Theorem3
 end CopositiveAngles

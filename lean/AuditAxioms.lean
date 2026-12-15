@@ -27,6 +27,7 @@ import CopositiveAngles.Theorem4And5AsymptoticSmallDim
 #print axioms CopositiveAngles.cp5_multiplier_Y_factorization
 #print axioms CopositiveAngles.cp5_multiplier_X_factorization
 #print axioms CopositiveAngles.cp5_kkt_criticality_in_cop5
+#print axioms CopositiveAngles.cp5_global_nash_bounds
 
 -- Theorems 4 & 5
 #print axioms CopositiveAngles.weighted_am_gm_3_1

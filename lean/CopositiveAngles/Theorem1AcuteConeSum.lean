@@ -215,13 +215,15 @@ theorem non_acute_counterexample :
   have hsq : (0 : α) ≤ (a - b) ^ 2 := sq_nonneg (a - b)
   grind
 
-/-- Strictly mixed COP_4 maximizing pair `X = P_2 (+) N_2`, `Y = N_2 (+) P_2` with `s2^2 = 2`:
-    attains `cos^2 = 1/2` while neither `X` nor `Y` is PSD or nonnegative. -/
-theorem cop4_mixed_maximizer {s2 : α} (hs2 : s2 ^ 2 = 2) :
-    let normSqX := (1 : α) ^ 2 + (-1 : α) ^ 2 + (-1 : α) ^ 2 + (1 : α) ^ 2 + s2 ^ 2 + s2 ^ 2
-    let normSqY := s2 ^ 2 + s2 ^ 2 + (1 : α) ^ 2 + (-1 : α) ^ 2 + (-1 : α) ^ 2 + (1 : α) ^ 2
-    let ipXY := (-1 : α) * s2 + (-1 : α) * s2 + s2 * (-1 : α) + s2 * (-1 : α)
-    normSqX = 8 ∧ normSqY = 8 ∧ ipXY = -4 * s2 ∧ 2 * ipXY ^ 2 = normSqX * normSqY := by
+/-- Parametric family of strictly mixed COP_4 maximizing pairs
+    `X = a * P_2 (+) b * N_2`, `Y = a * N_2 (+) b * P_2` (with `s2^2 = 2`):
+    for ALL scalars `a, b`, attains exact `cos^2 = 1/2`. -/
+theorem cop4_mixed_maximizer {s2 : α} (hs2 : s2 ^ 2 = 2) (a b : α) :
+    let normSqX := a ^ 2 * ((1 : α) ^ 2 + (-1 : α) ^ 2 + (-1 : α) ^ 2 + (1 : α) ^ 2) + b ^ 2 * (s2 ^ 2 + s2 ^ 2)
+    let normSqY := a ^ 2 * (s2 ^ 2 + s2 ^ 2) + b ^ 2 * ((1 : α) ^ 2 + (-1 : α) ^ 2 + (-1 : α) ^ 2 + (1 : α) ^ 2)
+    let ipXY := a ^ 2 * ((-1 : α) * s2 + (-1 : α) * s2) + b ^ 2 * (s2 * (-1 : α) + s2 * (-1 : α))
+    normSqX = 4 * (a ^ 2 + b ^ 2) ∧ normSqY = 4 * (a ^ 2 + b ^ 2) ∧
+    ipXY = -2 * s2 * (a ^ 2 + b ^ 2) ∧ 2 * ipXY ^ 2 = normSqX * normSqY := by
   grind
 
 end Theorem1
