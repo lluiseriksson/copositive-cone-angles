@@ -1,0 +1,62 @@
+{
+  "ast_zero_float": [
+    0,
+    0,
+    0
+  ],
+  "certificates": [
+    {
+      "cop4_mixed_cos2": "1/2",
+      "id": "C01",
+      "name": "acute_cone_sum_and_counterexample",
+      "non_acute_c_K1K2_sq": "1/2",
+      "non_acute_c_K1_sq": "9/25",
+      "non_acute_c_XY_sq": "49/81",
+      "verified": true
+    },
+    {
+      "alpha": "(-1/5) + (1/5)*sqrt(5)",
+      "beta": "(4/15) + (0)*sqrt(5)",
+      "c0_cos2": "(3/10) + (1/10)*sqrt(5)",
+      "cos_gamma5_neg": "(1/2) + (1/10)*sqrt(5)",
+      "id": "C02",
+      "name": "gamma5_exact_cubic_duality",
+      "r_minus": "(17/8) + (-7/8)*sqrt(5)",
+      "r_plus": "(13/8) + (-1/8)*sqrt(5)",
+      "subcase1_gap": "(-3081/352) + (1389/352)*sqrt(5)",
+      "verified": true
+    },
+    {
+      "M1_diag_weight": "(-1) + (1)*sqrt(5)",
+      "M2_J_weight": "(3) + (-1)*sqrt(5)",
+      "M2_orbit_weight": "(-1/4) + (1/4)*sqrt(5)",
+      "id": "C03",
+      "nA2": "(10) + (0)*sqrt(5)",
+      "nP2": "(3) + (1)*sqrt(5)",
+      "name": "cp5_kkt_criticality_certificates",
+      "slackness_A_M1": "0",
+      "slackness_P_M2": "0",
+      "verified": true
+    },
+    {
+      "alpha6": "8/45",
+      "beta6": "8/27",
+      "c6": "8/15",
+      "id": "C04",
+      "name": "asymptotic_and_n6_exact_8_15",
+      "sig_3_3_slack": "8/675",
+      "sig_4_2_slack": "0",
+      "verified": true
+    },
+    {
+      "cos2_m8_rational_w": "(889/2584) + (130/969)*sqrt(2)",
+      "id": "C05",
+      "integer_square_margin": "54080000 > 53831569",
+      "name": "mobius_ladder_m8_beats_8_15",
+      "petersen_and_n6_ceiling": "8/15",
+      "verified": true,
+      "w_rational": "13/20"
+    }
+  ],
+  "schema": "copositive-cone-angles/certificates/v1"
+}

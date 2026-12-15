@@ -1,0 +1,38 @@
+import CopositiveAngles.OrdFieldCore
+import CopositiveAngles.Theorem1AcuteConeSum
+import CopositiveAngles.Theorem2Gamma5
+import CopositiveAngles.Theorem3CP5Criticality
+import CopositiveAngles.Theorem4And5AsymptoticSmallDim
+
+-- Theorem 1
+#print axioms CopositiveAngles.acute_cone_sum_identity
+#print axioms CopositiveAngles.acute_cone_sum_quadratic_bound
+#print axioms CopositiveAngles.acute_cone_sum_cosine_sq_bound
+#print axioms CopositiveAngles.acute_cone_sum_equality_iff
+#print axioms CopositiveAngles.non_acute_counterexample
+#print axioms CopositiveAngles.cop4_mixed_maximizer
+
+-- Theorem 2
+#print axioms CopositiveAngles.small_inertia_n_minus_one
+#print axioms CopositiveAngles.small_inertia_n_plus_two
+#print axioms CopositiveAngles.gamma5_cubic_duality_identity
+#print axioms CopositiveAngles.gamma5_subcase1_strict_gap
+#print axioms CopositiveAngles.gamma5_exact_upper_bound
+#print axioms CopositiveAngles.gamma5_equality_rigidity
+#print axioms CopositiveAngles.c5_attainment_exact
+#print axioms CopositiveAngles.am_gm_5_unit_rigidity
+
+-- Theorem 3
+#print axioms CopositiveAngles.c5_spectral_projector_identities
+#print axioms CopositiveAngles.cp5_multiplier_Y_factorization
+#print axioms CopositiveAngles.cp5_multiplier_X_factorization
+#print axioms CopositiveAngles.cp5_kkt_criticality_in_cop5
+
+-- Theorems 4 & 5
+#print axioms CopositiveAngles.weighted_am_gm_3_1
+#print axioms CopositiveAngles.list_S1_minus_S2_sq_bound
+#print axioms CopositiveAngles.universal_finite_n_cubic_bound
+#print axioms CopositiveAngles.gq_q_q2_identity
+#print axioms CopositiveAngles.gamma6_exact_8_15_sig_4_2
+#print axioms CopositiveAngles.gamma6_exact_8_15_sig_3_3
+#print axioms CopositiveAngles.mobius_ladder_m8_eigenvectors_and_separation
