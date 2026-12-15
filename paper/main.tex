@@ -60,12 +60,11 @@ Second, bypassing the non-convexity of the trace-zero symmetric nonnegative inve
 \gamma_5 = \theta_{\max}(\mathcal{P}_5 + \mathcal{N}_5) = \arccos\!\left(-\frac{5+\sqrt{5}}{10}\right) \approx 0.757517\,\pi,
 \]
 attained uniquely (up to positive scaling, permutation, and swapping) by the $5$-cycle pair $(P_{C_5}, A(C_5))$, with no strictly mixed maximizers in $\mathcal{P}_5 + \mathcal{N}_5$.
-Third, we construct explicit rank-one completely positive ($\mathcal{CP}_5$) factorizations of both dual KKT multipliers at $(P_{C_5}, A(C_5))$, proving that $(P_{C_5}, A(C_5))$ is a strict global Nash equilibrium (critical) pair of the full copositive cone $\mathcal{COP}_5$: $\angle(A(C_5), \mathcal{COP}_5) = \angle(P_{C_5}, \mathcal{COP}_5) = \gamma_5$.
-Fourth, extending cubic trace duality to arbitrary dimension $n \ge 2$, we prove the universal finite-$n$ bound $1 - \cos^2 \gamma_n \ge \bigl(1 + \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n-2}}\bigr)^{-1}$, which matches Goldberg and Shaked-Monderer's generalized-quadrangle construction $GQ(q, q^2)$ in exponent and pins down the exact asymptotic order $\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \Theta(n^{-1/8})$ with $\liminf$ and $\limsup$ bracketed within $6.8\%$:
+Third, we construct explicit rank-one completely positive ($\mathcal{CP}_5$) factorizations of both dual KKT multipliers at $(P_{C_5}, A(C_5))$, proving that $(P_{C_5}, A(C_5))$ is a strict global Nash equilibrium (critical) pair of the full copositive cone $\mathcal{COP}_5$, meaning each matrix is the unique best response to the other over all of $\mathcal{COP}_5$: $\angle(A(C_5), \mathcal{COP}_5) = \angle(P_{C_5}, \mathcal{COP}_5) = \gamma_5$ (while leaving $\theta_{\max}(\mathcal{COP}_5) = \gamma_5$ open).
+Fourth, extending cubic trace duality to arbitrary dimension $n \ge 2$, we prove the universal finite-$n$ bound $1 - \cos^2 \gamma_n \ge \bigl(1 + \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n-2}}\bigr)^{-1}$, which matches Goldberg and Shaked-Monderer's generalized-quadrangle construction $GQ(q, q^2)$ in exponent and pins down the exact asymptotic order $\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \Theta(n^{-1/8})$ with the ratio of $\limsup$ and $\liminf$ constants bounded by $3^{3/8}/\sqrt{2} \approx 1.0676$:
 \[
-\frac{2}{3^{3/8}} \le \liminf_{n \to \infty} n^{1/8}\bigl(\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n)\bigr) \le \limsup_{n \to \infty} n^{1/8}\bigl(\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n)\bigr) \le \sqrt{2},
+\frac{2}{3^{3/8}} \le \liminf_{n \to \infty} n^{1/8}\bigl(\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n)\bigr) \le \limsup_{n \to \infty} n^{1/8}\bigl(\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n)\bigr) \le \sqrt{2}.
 \]
-with an upper-to-lower constant ratio of $3^{3/8}/\sqrt{2} \approx 1.0676$.
 Finally, we prove the exact rational cubic ceiling $\cos^2 \gamma_6 \le 8/15$ and construct a weighted M\"obius ladder $M_8(w_*)$ achieving $\cos^2 \gamma_8 \ge (7 + \sqrt{25 - 16\sqrt{2}})/16 > 8/15$, strictly beating the $10$-vertex Petersen graph in dimension $8$ and establishing $\gamma_4 < \gamma_5 \le \gamma_6 < \gamma_8$.
 All algebraic, inner-product, cubic-duality, $\mathcal{CP}_5$-factorization, copositive-duality, and finite-list polynomial cores of the main theorems are verified by a zero-float Python certificate suite and formally proved in standalone Pure-Init Lean~4.36.0 ($26$ audited theorems, zero \texttt{sorry}, standard axioms only), while standard analytic and graph-theoretic bridge ingredients are proved in the manuscript text.
 \end{abstract}
@@ -111,7 +110,7 @@ Using adjacency matrices of collinearity graphs of classical generalized quadran
 \item \textbf{Exact low-dimensional values:} Compute $\gamma_n$ for $n \ge 5$ (noting in~\cite[Section~4]{GoldbergShakedMonderer2014} that Spector's~\cite{Spector2011} cubic condition $\sum_{i=1}^5 \lambda_i^3 \ge 0$ makes the $n = 5$ trace-zero SNIEP feasible set non-convex, requiring a new approach) and determine $\theta_{\max}(\COPn)$ for $n = 3, 4, \dots$.
 \item \textbf{Criticality in $\COPn$ and quantitative asymptotics:} Determine whether natural extremal pairs $(P, N)$ are critical pairs of $\COPn$ itself~\cite[Section~7, Remark~2]{GoldbergShakedMonderer2014}, and quantify the convergence rate of $\pi - \gamma_n$ as $n \to \infty$.
 \end{enumerate}
-Recently, Gourion~\cite{Gourion2025} proved $\theta_{\max}(\mathcal{COP}_3) = \frac{3\pi}{4}$ and classified its antipodal pairs via an explicit case analysis, and Yu and Zhang~\cite{YuZhang2025} studied the angular spectrum of $\mathcal{COP}_3$. However, the question $\theta_{\max}(\Pn + \Nn) = \gamma_n$ for $n \ge 4$, the exact value of $\theta_{\max}(\mathcal{COP}_4)$, the exact value of $\gamma_5$, criticality in $\mathcal{COP}_5$, and the convergence rate of $\pi - \gamma_n$ have all remained open.
+Recently, Gourion~\cite{Gourion2026} proved $\theta_{\max}(\mathcal{COP}_3) = \frac{3\pi}{4}$ and classified its antipodal pairs via an explicit case analysis, and Yu and Zhang~\cite{YuZhang2025} studied the angular spectrum of $\mathcal{COP}_3$. However, the question $\theta_{\max}(\Pn + \Nn) = \gamma_n$ for $n \ge 4$, the exact value of $\theta_{\max}(\mathcal{COP}_4)$, the exact value of $\gamma_5$, criticality in $\mathcal{COP}_5$, and the convergence rate of $\pi - \gamma_n$ have all remained open.
 
 \subsection{Summary of Main Results}
 
@@ -124,7 +123,7 @@ As immediate consequences:
 \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
 \item $\theta_{\max}(\Pn + \Nn) = \gamma_n$ for \emph{all} $n \ge 2$, settling the second question in~\cite[Section~7, Remark~2]{GoldbergShakedMonderer2014} and~\cite[Section~3.3]{BermanDurShakedMonderer2015};
 \item $\theta_{\max}(\mathcal{COP}_2) = \theta_{\max}(\mathcal{COP}_3) = \theta_{\max}(\mathcal{COP}_4) = \frac{3\pi}{4}$;
-\item every antipodal pair in $\mathcal{COP}_3$ is pure (giving a short conceptual proof of Gourion's~\cite{Gourion2025} classification), whereas $n = 4$ is the smallest dimension in which strictly mixed antipodal pairs $(P_2 \oplus \widetilde{N}_2, \widetilde{N}_2 \oplus P_2) \in (\mathcal{COP}_4 \setminus (\mathcal{P}_4 \cup \mathcal{N}_4))^2$ arise (with $\norm{P_2} = \norm{\widetilde{N}_2} = 2$).
+\item every antipodal pair in $\mathcal{COP}_3$ is pure (giving a short conceptual proof of Gourion's~\cite{Gourion2026} classification), whereas $n = 4$ is the smallest dimension in which strictly mixed antipodal pairs $(P_2 \oplus \widetilde{N}_2, \widetilde{N}_2 \oplus P_2) \in (\mathcal{COP}_4 \setminus (\mathcal{P}_4 \cup \mathcal{N}_4))^2$ arise (with $\norm{P_2} = \norm{\widetilde{N}_2} = 2$).
 \end{itemize}
 
 \item \textbf{Exact Resolution and Rigidity at $n = 5$ (Theorem~\ref{thm:gamma5}, Corollary~\ref{cor:spn5-rigidity}).}
@@ -153,7 +152,7 @@ Combined with the generalized-quadrangle family $GQ(q, q^2)$ and prime-gap densi
 whose ratio $\sqrt{2}/(2 \cdot 3^{-3/8}) = 3^{3/8}/\sqrt{2} \approx 1.06759$ is within $6.8\%$ of exact closure.
 
 \item \textbf{Exact $n = 6$ Ceiling and Weighted M\"obius Ladder $M_8$ Separating $\gamma_6 < \gamma_8$ (Theorem~\ref{thm:n6-m8}).}
-We prove via a single case-free rational cubic duality identity that $\cos^2 \gamma_6 \le 8/15$ ($\gamma_6 \le \arccos(-\sqrt{8/15}) \approx 0.760618\,\pi$), matching the $10$-vertex Petersen graph value. In dimension $8$, the weighted M\"obius ladder $M_8(w) = A(C_8) + w M_4$ at exact optimal weight $w_* = (-1 + \sqrt{25 - 16\sqrt{2}})/(2(\sqrt{2}-1)) \approx 0.652223$ (and already at the rational witness $w = 13/20$) achieves
+We prove via a single case-free rational cubic duality identity that $\cos^2 \gamma_6 \le 8/15$ ($\gamma_6 \le \arccos(-\sqrt{8/15}) \approx 0.760618\,\pi$), matching the $10$-vertex Petersen graph value. In dimension $8$, the weighted M\"obius ladder $M_8(w) = A(C_8) + w R_8$ (where $R_8$ is the antipodal rung matching matrix) at exact optimal weight $w_* = (-1 + \sqrt{25 - 16\sqrt{2}})/(2(\sqrt{2}-1)) \approx 0.652223$ (and already at the rational witness $w = 13/20$) achieves
 \[
 \cos^2 \gamma_8 \ge \frac{7 + \sqrt{25 - 16\sqrt{2}}}{16} \approx 0.533770 > \frac{8}{15},
 \]
@@ -226,7 +225,7 @@ so under (i)--(iii), $Q_c(p_1+p_2, n_1+n_2) = 0$ is equivalent to $\ip{p_1}{n_1}
 \label{rem:non-acute}
 The acuteness hypothesis in Theorem~\ref{thm:acute-sum} cannot be relaxed, even when $K_1 + K_2$ remains pointed and $K_2$ is a single ray. Indeed, in $\R^3$ take $K_1 = \cone\{u_1, u_2\}$ with $u_1 = (2, 0, 1)$, $u_2 = (-2, 0, 1)$, and $K_2 = \R_+ v$ with $v = (0, 1, -1)$.
 Then $K_1 + K_2$ is pointed: $a u_1 + b u_2 + t v = (2(a-b), t, a+b-t) = 0$ with $a,b,t \ge 0$ forces $t = 0$ and $a = b = 0$.
-The maximal self-angle of $K_1$ satisfies $-\ip{u_1}{u_2}/(\norm{u_1}\norm{u_2}) = 3/5 = 0.6$, while the maximal cross-cone cosine is
+Note that $K_1$ fails acuteness since $\ip{u_1}{u_2} = -3 < 0$, with maximal self-angle satisfying $-\ip{u_1}{u_2}/(\norm{u_1}\norm{u_2}) = 3/5 = 0.6$, while the maximal cross-cone cosine is
 \[
 \sup_{a, b \ge 0} \frac{-\ip{a u_1 + b u_2}{v}}{\norm{a u_1 + b u_2}\norm{v}} = \sup_{a, b \ge 0} \frac{a + b}{\sqrt{2\bigl(4(a-b)^2 + (a+b)^2\bigr)}} = \frac{1}{\sqrt{2}} \approx 0.7071,
 \]
@@ -567,7 +566,7 @@ For an explicit non-asymptotic bound valid for all $n \ge 27$: when $27 \le n \l
 \section{Small-Dimension Landscape: \texorpdfstring{$n = 6$}{n=6} Ceiling and Weighted M\"obius Ladder \texorpdfstring{$M_8$}{M\_8}}
 \label{sec:n6-m8}
 
-In dimension $n = 6$, the universal bound~\eqref{eq:finite-n-cos2} gives $\cos^2 \gamma_6 \le 0.5622$. Applying the finite-dimensional cubic trace-duality method directly to $n = 6$ sharpens this to an exact rational ceiling $8/15$ with zero case splits. Remarkably, $8/15$ is also the exact value of $\cos^2 \angle(A(G_{\mathrm{Pet}}), \mathcal{P}_{10})$ for the $10$-vertex Petersen graph $G_{\mathrm{Pet}}$ (whose spectrum is $3^1, 1^5, (-2)^4$, so $4 \cdot 4 / 30 = 8/15$). We show that a weighted $8$-vertex M\"obius ladder strictly surpasses $8/15$, proving $\gamma_6 < \gamma_8$.
+In dimension $n = 6$, the universal bound~\eqref{eq:finite-n-cos2} gives $\cos^2 \gamma_6 \le 0.5623$ (specifically $0.562236\dots$). Applying the finite-dimensional cubic trace-duality method directly to $n = 6$ sharpens this to an exact rational ceiling $8/15$ with zero case splits. Remarkably, $8/15$ is also the exact value of $\cos^2 \angle(A(G_{\mathrm{Pet}}), \mathcal{P}_{10})$ for the $10$-vertex Petersen graph $G_{\mathrm{Pet}}$ (whose spectrum is $3^1, 1^5, (-2)^4$, so $4 \cdot 4 / 30 = 8/15$). We show that a weighted $8$-vertex M\"obius ladder strictly surpasses $8/15$, proving $\gamma_6 < \gamma_8$.
 
 \begin{theorem}[Exact $n = 6$ Cubic Ceiling and Strict Separation $\gamma_6 < \gamma_8$]
 \label{thm:n6-m8}
@@ -633,7 +632,7 @@ Table~\ref{tab:summary} summarizes the resulting low-dimensional and asymptotic 
 $n$ & $\gamma_n = \theta_{\max}(\Pn + \Nn)$ & $\theta_{\max}(\COPn)$ & Witness / Source \\
 \midrule
 $2$ & $\frac{3\pi}{4} = 0.75\pi$ & $\frac{3\pi}{4}$ & $K_2$~\cite{HiriartUrrutySeeger2010} \\
-$3$ & $\frac{3\pi}{4}$ (pure pairs only) & $\frac{3\pi}{4}$ & Cor.~\ref{cor:spn-cop4} (cf.~\cite{Gourion2025}) \\
+$3$ & $\frac{3\pi}{4}$ (pure pairs only) & $\frac{3\pi}{4}$ & Cor.~\ref{cor:spn-cop4} (cf.~\cite{Gourion2026}) \\
 $4$ & $\frac{3\pi}{4}$ (mixed pairs exist) & $\frac{3\pi}{4}$ & Cor.~\ref{cor:spn-cop4}, $P_2 \oplus \widetilde{N}_2$ \\
 $5$ & $\arccos\bigl(-\frac{5+\sqrt{5}}{10}\bigr) \approx 0.757517\pi$ & $\ge \gamma_5$ (strict Nash pair) & Thms.~\ref{thm:gamma5}, \ref{thm:cp5-nash}, $C_5$ \\
 $6$ & $[\gamma_5,\, \arccos(-\sqrt{8/15})] \subseteq [0.7575\pi, 0.7607\pi]$ & $\ge \gamma_6$ & Thm.~\ref{thm:n6-m8}(a) \\
@@ -646,7 +645,7 @@ $\infty$ & $\pi - \gamma_n \in \bigl[\frac{2}{3^{3/8}}-o(1),\, \sqrt{2}+o(1)\big
 \section{Formal Verification and Reproducibility}
 \label{sec:verification}
 
-To maximize auditability while maintaining strict honesty regarding formalization scope, our results are backed by a three-layer public MIT-licensed artifact repository (\url{https://github.com/lluiseriksson/copositive-cone-angles}, tag \texttt{v1.3.0}):
+To maximize auditability while maintaining strict honesty regarding formalization scope, our results are backed by a three-layer public MIT-licensed artifact repository (\url{https://github.com/lluiseriksson/copositive-cone-angles}, tag \texttt{v1.3.1}):
 
 \begin{enumerate}[leftmargin=2em,itemsep=3pt]
 \item \textbf{Layer 1 (Zero-Float Exact Algebraic Verifier, \texttt{python/verify\_zero\_float.py}).}
@@ -660,7 +659,7 @@ Built with \texttt{-DwarningAsError=true}, zero external dependencies (no Mathli
 \begin{remark}[Transparent Scope of Machine Verification]
 The Lean~4.36.0 library formally proves (over an arbitrary ordered field $\alpha$, arbitrary abstract inner-product space $V$, arbitrary finite eigenvalue lists \texttt{xs, ys : List} $\alpha$, and arbitrary $5 \times 5$ copositive matrices \texttt{IsCopositive5 H}) every algebraic, inner-product, cubic-duality, $\mathcal{CP}_5$-factorization, global Nash copositive-duality inequality (\texttt{cp5\_global\_nash\_bounds}), and finite-list polynomial core of Theorems~\ref{thm:acute-sum}--\ref{thm:n6-m8}.
 In particular, \texttt{acute\_cone\_sum\_quadratic\_bound} and \texttt{acute\_cone\_sum\_cosine\_sq\_bound} take the cross-cone quadratic inequality $Q_c(p, n) \ge 0$ directly as hypothesis \texttt{hcross} rather than formalizing a real supremum, and \texttt{cop4\_mixed\_maximizer} formally verifies the parametric Frobenius norm and inner-product algebra for $(a P_2 \oplus b \widetilde{N}_2, a \widetilde{N}_2 \oplus b P_2)$ while non-membership in $\mathcal{P}_4 \cup \mathcal{N}_4$ is proved in the text.
-Standard analytic and matrix-theoretic bridge ingredients used in the paper prose, specifically the spectral theorem for real symmetric matrices, Perron-Frobenius spectral radius bounds $|\lambda_i| \le \lambda_1$, Diananda's $n \le 4$ decomposition $\COPn = \SPNn$, monotonicity of $\arccos$ and $\arcsin$, Cauchy-Schwarz equality uniqueness in Theorem~\ref{thm:cp5-nash}, the Prime Number Theorem and Bertrand's postulate in Theorem~\ref{thm:asymptotic}(b), and the classification of triangle-free $5$-vertex graphs in Theorem~\ref{thm:gamma5}, are proved in the manuscript text and are not re-formalized from first principles in Pure-Init Lean~4.
+Standard analytic and matrix-theoretic bridge ingredients used in the paper prose, specifically the spectral theorem for real symmetric matrices, Perron-Frobenius spectral radius bounds $|\lambda_i| \le \lambda_1$, Diananda's $n \le 4$ decomposition $\COPn = \SPNn$, monotonicity of $\arccos$ and $\arcsin$, Cauchy-Schwarz equality uniqueness in Theorem~\ref{thm:cp5-nash}, the Prime Number Theorem and Bertrand's postulate in Theorem~\ref{thm:asymptotic}(b), the classification of triangle-free $5$-vertex graphs in Theorem~\ref{thm:gamma5}, and the $C_5 + \overline{C_5}$ exclusion of Corollary~\ref{cor:spn5-rigidity}, are proved in the manuscript text and are not re-formalized from first principles in Pure-Init Lean~4.
 \end{remark}
 
 \begin{table}[t]
@@ -669,16 +668,16 @@ Standard analytic and matrix-theoretic bridge ingredients used in the paper pros
 \label{tab:lean-map}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{7.4cm}@{}}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{6.6cm}@{}}
 \toprule
 Paper Result & Lean Module & Audited Theorems \\
 \midrule
-Thm.~\ref{thm:acute-sum}, Rem.~\ref{rem:non-acute}, Cor.~\ref{cor:spn-cop4} & \texttt{Theorem1AcuteConeSum} & \texttt{acute\_cone\_sum\_identity}, \texttt{acute\_cone\_sum\_quadratic\_bound}, \texttt{acute\_cone\_sum\_cosine\_sq\_bound}, \texttt{acute\_cone\_sum\_equality\_iff}, \texttt{non\_acute\_counterexample}, \texttt{cop4\_mixed\_maximizer} \\
-Lem.~\ref{lem:small-inertia}, Thm.~\ref{thm:gamma5} & \texttt{Theorem2Gamma5} & \texttt{small\_inertia\_n\_minus\_one}, \texttt{small\_inertia\_n\_plus\_two}, \texttt{gamma5\_cubic\_duality\_identity}, \texttt{gamma5\_subcase1\_strict\_gap}, \texttt{gamma5\_exact\_upper\_bound}, \texttt{gamma5\_equality\_rigidity}, \texttt{c5\_attainment\_exact}, \texttt{am\_gm\_5\_unit\_rigidity} \\
-Thm.~\ref{thm:cp5-nash} & \texttt{Theorem3CP5Criticality} & \texttt{c5\_spectral\_projector\_identities}, \texttt{cp5\_multiplier\_Y\_factorization}, \texttt{cp5\_multiplier\_X\_factorization}, \texttt{cp5\_kkt\_criticality\_in\_cop5}, \texttt{cp5\_global\_nash\_bounds} \\
+Thm.~\ref{thm:acute-sum}, Rem.~\ref{rem:non-acute}, Cor.~\ref{cor:spn-cop4} & \texttt{Theorem1\allowbreak AcuteConeSum} & \texttt{acute\_cone\_sum\_identity}, \texttt{acute\_cone\_sum\_quadratic\_bound}, \texttt{acute\_cone\_sum\_cosine\_sq\_bound}, \texttt{acute\_cone\_sum\_equality\_iff}, \texttt{non\_acute\_counterexample}, \texttt{cop4\_mixed\_maximizer} \\
+Lem.~\ref{lem:small-inertia}, Thm.~\ref{thm:gamma5} & \texttt{Theorem2\allowbreak Gamma5} & \texttt{small\_inertia\_n\_minus\_one}, \texttt{small\_inertia\_n\_plus\_two}, \texttt{gamma5\_cubic\_duality\_identity}, \texttt{gamma5\_subcase1\_strict\_gap}, \texttt{gamma5\_exact\_upper\_bound}, \texttt{gamma5\_equality\_rigidity}, \texttt{c5\_attainment\_exact}, \texttt{am\_gm\_5\_unit\_rigidity} \\
+Thm.~\ref{thm:cp5-nash} & \texttt{Theorem3\allowbreak CP5Criticality} & \texttt{c5\_spectral\_projector\_identities}, \texttt{cp5\_multiplier\_Y\_factorization}, \texttt{cp5\_multiplier\_X\_factorization}, \texttt{cp5\_kkt\_criticality\_in\_cop5}, \texttt{cp5\_global\_nash\_bounds} \\
 Thm.~\ref{thm:asymptotic} (AM-GM) & \texttt{OrdFieldCore} & \texttt{weighted\_am\_gm\_3\_1} \\
-Thm.~\ref{thm:asymptotic} & \texttt{Theorem4And5\dots} & \texttt{list\_S1\_minus\_S2\_sq\_bound}, \texttt{universal\_finite\_n\_cubic\_bound}, \texttt{gq\_q\_q2\_identity} \\
-Thm.~\ref{thm:n6-m8} & \texttt{Theorem4And5\dots} & \texttt{gamma6\_exact\_8\_15\_sig\_4\_2}, \texttt{gamma6\_exact\_8\_15\_sig\_3\_3}, \texttt{mobius\_ladder\_m8\_eigenvectors\_and\_separation} \\
+Thm.~\ref{thm:asymptotic} & \texttt{Theorem4And5\allowbreak Asymptotic\allowbreak SmallDim} & \texttt{list\_S1\_minus\_S2\_sq\_bound}, \texttt{universal\_finite\_n\_cubic\_bound}, \texttt{gq\_q\_q2\_identity} \\
+Thm.~\ref{thm:n6-m8} & \texttt{Theorem4And5\allowbreak Asymptotic\allowbreak SmallDim} & \texttt{gamma6\_exact\_8\_15\_sig\_4\_2}, \texttt{gamma6\_exact\_8\_15\_sig\_3\_3}, \texttt{mobius\_ladder\_m8\_\allowbreak eigenvectors\_and\_separation} \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -688,7 +687,7 @@ Thm.~\ref{thm:n6-m8} & \texttt{Theorem4And5\dots} & \texttt{gamma6\_exact\_8\_15
 
 Our results narrow the remaining landscape of copositive cone maximal angles to three concrete questions:
 \begin{enumerate}[leftmargin=2em,itemsep=3pt]
-\item \textbf{Question~1 of~\cite{GoldbergShakedMonderer2014} at $n = 5$:} Does $\theta_{\max}(\mathcal{COP}_5) = \gamma_5 = \arccos\bigl(-\frac{5+\sqrt{5}}{10}\bigr)$? Theorem~\ref{thm:cp5-nash} establishes that $(P_{C_5}, A(C_5))$ is a strict global Nash pair of $\mathcal{COP}_5$ (ruling out any unilateral deviation into $\mathcal{COP}_5 \setminus \mathcal{SPN}_5$), and numerical optimization over pairs of Hildebrand extreme rays never exceeds $\gamma_5$. Proving or disproving $\theta_{\max}(\mathcal{COP}_5) = \gamma_5$ requires bounding $\angle(H_1, H_2)$ when both $H_1, H_2$ lie in $\mathcal{COP}_5 \setminus \mathcal{SPN}_5$.
+\item \textbf{Question~1 of~\cite{GoldbergShakedMonderer2014} at $n = 5$:} Does $\theta_{\max}(\mathcal{COP}_5) = \gamma_5 = \arccos\bigl(-\frac{5+\sqrt{5}}{10}\bigr)$? Theorem~\ref{thm:cp5-nash} establishes that $(P_{C_5}, A(C_5))$ is a strict global Nash pair of $\mathcal{COP}_5$ (ruling out any unilateral deviation into $\mathcal{COP}_5 \setminus \mathcal{SPN}_5$), and numerical optimization over pairs of Hildebrand extreme rays never exceeds $\gamma_5$. Proving or disproving $\theta_{\max}(\mathcal{COP}_5) = \gamma_5$ requires bounding $\angle(H_1, H_2)$ whenever at least one of $H_1, H_2$ lies in $\mathcal{COP}_5 \setminus \mathcal{SPN}_5$ (outside unilateral deviations from $(P_{C_5}, A(C_5))$).
 \item \textbf{Exact values of $\gamma_6$ and $\gamma_7$:} Exhaustive testing over all $32{,}768$ unweighted $6$-vertex graphs and randomized weighted searches in orders $6$ and $7$ never exceed $\gamma_5$. We conjecture that $\gamma_6 = \gamma_5$ (and ask whether $\gamma_7 = \gamma_5$ as well, whereas Theorem~\ref{thm:n6-m8} proves $\gamma_8 > \gamma_6$).
 \item \textbf{Exact asymptotic constant:} Determine the exact limit $L := \lim_{n \to \infty} n^{1/8}(\pi - \gamma_n) \in [2 / 3^{3/8}, \sqrt{2}] \approx [1.3247, 1.4142]$. In particular, does incorporating higher odd trace inequalities $\Tr(N^5) \ge 0$ or entrywise nonnegativity constraints raise the lower bound from $2/3^{3/8}$ to $\sqrt{2}$, or do weighted non-regular graphs beat $GQ(q, q^2)$ asymptotically?
 \end{enumerate}
@@ -712,7 +711,7 @@ F.~Goldberg and N.~Shaked-Monderer,
 Electronic Journal of Linear Algebra \textbf{27} (2014), 837--850,
 arXiv:1307.7519.
 
-\bibitem{Gourion2025}
+\bibitem{Gourion2026}
 D.~Gourion,
 \emph{The maximal angle between $3 \times 3$ copositive matrices},
 Optimization Letters \textbf{20} (2026), no.~3, 595--609,

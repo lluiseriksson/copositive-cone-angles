@@ -17,7 +17,7 @@ Complete self-contained proof, zero-float algebraic certificates, high-precision
 4. **Exact $n^{-1/8}$ Asymptotic Convergence Rate (Theorem 5.1):** Universal finite-$n$ bound $1 - \cos^2 \gamma_n \ge \bigl(1 + \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n-2}}\bigr)^{-1}$ matching generalized quadrangles $GQ(q, q^2)$ in exponent:
    $$\frac{2}{3^{3/8}} \le \liminf_{n \to \infty} n^{1/8}(\pi - \gamma_n) \le \limsup_{n \to \infty} n^{1/8}(\pi - \gamma_n) \le \sqrt{2}$$
    (constant ratio $3^{3/8}/\sqrt{2} \approx 1.0676$).
-5. **Exact $n = 6$ Ceiling and Weighted Mobius Ladder $M_8$ (Theorem 6.1):** Case-free rational cubic duality proves $\cos^2 \gamma_6 \le 8/15$, while the weighted Mobius ladder $M_8(w_*)$ achieves $\cos^2 \gamma_8 \ge (7 + \sqrt{25 - 16\sqrt{2}})/16 \approx 0.533770 > 8/15$ (already beaten at $w = 13/20$), strictly separating $\gamma_4 < \gamma_5 \le \gamma_6 < \gamma_8$.
+5. **Exact $n = 6$ Ceiling and Weighted Mobius Ladder $M_8$ (Theorem 6.1):** Case-free rational cubic duality proves $\cos^2 \gamma_6 \le 8/15$, while the weighted Mobius ladder $M_8(w_*) = A(C_8) + w_* R_8$ achieves $\cos^2 \gamma_8 \ge (7 + \sqrt{25 - 16\sqrt{2}})/16 \approx 0.533770 > 8/15$ (already beaten at $w = 13/20$), strictly separating $\gamma_4 < \gamma_5 \le \gamma_6 < \gamma_8$.
 
 ## Verification Stack
 
