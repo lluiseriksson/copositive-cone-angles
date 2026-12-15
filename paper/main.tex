@@ -51,7 +51,7 @@
 \maketitle
 
 \begin{abstract}
-We resolve several open problems posed by Hiriart-Urruty and Seeger (2010), Goldberg and Shaked-Monderer (2014), and Berman, D\"ur, and Shaked-Monderer (2015) on the maximal angle of copositive and related matrix cones.
+We resolve several open problems arising from Hiriart-Urruty and Seeger (2010), Goldberg and Shaked-Monderer (2014), and Berman, D\"ur, and Shaked-Monderer (2015) on the maximal angle of copositive and related matrix cones.
 First, we establish a universal acute-cone sum angle theorem valid in every real inner-product space: for any two nonzero acute convex cones $K_1, K_2$ whose supremal cross-cone angle is at least $\frac{\pi}{2}$ (i.e., $c := \sup_{p \in K_1 \setminus \{0\},\, n \in K_2 \setminus \{0\}} (-\ip{p}{n}/(\norm{p}\norm{n})) \in [0, 1)$), the maximal angle of the Minkowski sum $K_1 + K_2$ equals $\arccos(-c)$, proved by a single exact quadratic identity with a complete equality characterization and a sharp three-dimensional counterexample showing that acuteness cannot be dropped.
 Applied to the self-dual cones $\mathcal{P}_n$ (positive semidefinite) and $\mathcal{N}_n$ (entrywise nonnegative symmetric), this resolves the second question in Section~7 of Goldberg and Shaked-Monderer (2014) (and Section~3.3 of Berman, D\"ur, and Shaked-Monderer (2015)) for all $n \ge 2$ by proving $\theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \gamma_n$, yields the exact value $\theta_{\max}(\mathcal{COP}_4) = \frac{3\pi}{4}$, recovers Gourion's theorem $\theta_{\max}(\mathcal{COP}_3) = \frac{3\pi}{4}$ together with pure-pair rigidity in a few lines, and identifies $n = 4$ as the smallest dimension in which strictly mixed antipodal pairs appear.
 
@@ -61,7 +61,7 @@ Second, bypassing the non-convexity of the trace-zero symmetric nonnegative inve
 \]
 attained uniquely (up to positive scaling, permutation, and swapping) by the $5$-cycle pair $(P_{C_5}, A(C_5))$, with no strictly mixed maximizers in $\mathcal{P}_5 + \mathcal{N}_5$.
 Third, we construct explicit rank-one completely positive ($\mathcal{CP}_5$) factorizations of both dual KKT multipliers at $(P_{C_5}, A(C_5))$, proving that $(P_{C_5}, A(C_5))$ is a strict global Nash equilibrium (critical) pair of the full copositive cone $\mathcal{COP}_5$: $\angle(A(C_5), \mathcal{COP}_5) = \angle(P_{C_5}, \mathcal{COP}_5) = \gamma_5$.
-Fourth, extending cubic trace duality to arbitrary dimension $n \ge 2$, we prove the universal finite-$n$ bound $1 - \cos^2 \gamma_n \ge \bigl(1 + \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n-2}}\bigr)^{-1}$, which matches Goldberg and Shaked-Monderer's generalized-quadrangle construction $GQ(q, q^2)$ in exponent and pins down the exact asymptotic order $\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \Theta(n^{-1/8})$ with the leading constant bracketed within $6.8\%$:
+Fourth, extending cubic trace duality to arbitrary dimension $n \ge 2$, we prove the universal finite-$n$ bound $1 - \cos^2 \gamma_n \ge \bigl(1 + \sqrt{1 + \frac{3\sqrt{3}}{16}\sqrt{n-2}}\bigr)^{-1}$, which matches Goldberg and Shaked-Monderer's generalized-quadrangle construction $GQ(q, q^2)$ in exponent and pins down the exact asymptotic order $\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n) = \Theta(n^{-1/8})$ with $\liminf$ and $\limsup$ bracketed within $6.8\%$:
 \[
 \frac{2}{3^{3/8}} \le \liminf_{n \to \infty} n^{1/8}\bigl(\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n)\bigr) \le \limsup_{n \to \infty} n^{1/8}\bigl(\pi - \theta_{\max}(\mathcal{P}_n + \mathcal{N}_n)\bigr) \le \sqrt{2},
 \]
@@ -181,8 +181,8 @@ and consequently (using the supremum definition of $\theta_{\max}$, without asse
 \label{eq:acute-angle}
 \theta_{\max}(K_1 + K_2) = \sup_{\substack{p \in K_1 \setminus \{0\} \\ n \in K_2 \setminus \{0\}}} \angle(p, n) = \arccos(-c).
 \end{equation}
-(In particular, for any two nonzero acute cones without restriction on the sign of $c$, $\theta_{\max}(K_1 + K_2) \le \max\bigl(\frac{\pi}{2}, \sup \angle(K_1, K_2)\bigr)$ by applying~\eqref{eq:acute-quadratic} with $c_+ = \max(c, 0) \in [0, 1)$.)
-Moreover, when $c \in (0, 1)$ and $\norm{X} = \norm{Y} = 1$, equality $\ip{X}{Y} = -c$ holds if and only if all of the following conditions are satisfied simultaneously:
+(In particular, for any two nonzero acute cones without restriction on the sign of $c$, if $c < 1$ then $\theta_{\max}(K_1 + K_2) \le \max\bigl(\frac{\pi}{2}, \sup \angle(K_1, K_2)\bigr)$ by applying~\eqref{eq:acute-quadratic} with $c_+ = \max(c, 0) \in [0, 1)$, while if $c = 1$ the bound $\theta_{\max}(K_1 + K_2) \le \pi$ holds trivially.)
+Moreover, when $c \in (0, 1)$ and $X, Y \in K_1 + K_2$ satisfy $\norm{X} = \norm{Y} = 1$, equality $\ip{X}{Y} = -c$ holds if and only if for \emph{every} (equivalently, some) decomposition $X = p_1 + n_1$ and $Y = p_2 + n_2$ with $p_1, p_2 \in K_1$ and $n_1, n_2 \in K_2$, all of the following conditions are satisfied simultaneously:
 \begin{enumerate}[label=(\roman*),leftmargin=2.2em,itemsep=2pt]
 \item $\ip{p_1}{p_2} = 0$ and $\ip{n_1}{n_2} = 0$;
 \item $\norm{p_1} = \norm{n_2}$ and $\ip{p_1}{n_2} = -c\norm{p_1}\norm{n_2}$;
@@ -254,12 +254,12 @@ belong to $\mathcal{COP}_4 \setminus (\mathcal{P}_4 \cup \mathcal{N}_4)$ and sat
 \end{corollary}
 
 \begin{proof}
-(a) In $(\Sn, \ip{\cdot}{\cdot})$, both $\Pn$ and $\Nn$ are self-dual nonzero closed convex cones, hence acute. For every $n \ge 2$, the coordinate matrices $E_{11} \in \Pn \setminus \{0\}$ and $E_{22} \in \Nn \setminus \{0\}$ satisfy $\ip{E_{11}}{E_{22}} = 0$, so $\gamma_n \ge \frac{\pi}{2}$ (indeed $\gamma_n \ge \frac{3\pi}{4}$ by $K_2 \oplus 0_{n-2}$). Since $\Pn + \Nn \subseteq \COPn$ is pointed, $\gamma_n < \pi$, so $c = -\cos \gamma_n \in [0, 1)$. Theorem~\ref{thm:acute-sum} directly yields $\theta_{\max}(\Pn + \Nn) = \gamma_n$.
+(a) In $(\Sn, \ip{\cdot}{\cdot})$, both $\Pn$ and $\Nn$ are self-dual nonzero closed convex cones, hence acute. For every $n \ge 2$, the coordinate matrices $E_{11} \in \Pn \setminus \{0\}$ and $E_{22} \in \Nn \setminus \{0\}$ satisfy $\ip{E_{11}}{E_{22}} = 0$, so $\gamma_n \ge \frac{\pi}{2}$ (indeed $\gamma_n \ge \frac{3\pi}{4}$ via $(P_2 \oplus 0_{n-2}, \widetilde{N}_2 \oplus 0_{n-2})$). Since $\Pn + \Nn \subseteq \COPn$ is pointed, $\gamma_n < \pi$, so $c = -\cos \gamma_n \in [0, 1)$. Theorem~\ref{thm:acute-sum} directly yields $\theta_{\max}(\Pn + \Nn) = \gamma_n$.
 
 (b) By Diananda's theorem~\cite{Diananda1962}, $\COPn = \Pn + \Nn$ for $n \in \{2, 3, 4\}$, and by Lemma~\ref{lem:small-inertia} below (or~\cite[Theorem~3]{GoldbergShakedMonderer2014}), $\gamma_2 = \gamma_3 = \gamma_4 = \frac{3\pi}{4}$. Combining these with (a) gives $\theta_{\max}(\COPn) = \frac{3\pi}{4}$ for $n \in \{2, 3, 4\}$.
 
 (c) Suppose $X = p_1 + n_1$ and $Y = p_2 + n_2$ are unit matrices in $\mathcal{COP}_3 = \mathcal{P}_3 + \mathcal{N}_3$ attaining $\angle(X, Y) = \frac{3\pi}{4}$ ($c = 1/\sqrt{2} \in (0, 1)$) with both $n_1 \ne 0$ and $n_2 \ne 0$. By Theorem~\ref{thm:acute-sum}(i)--(iv), $\ip{p_1}{p_2} = 0$, $\ip{n_1}{n_2} = 0$ (entrywise disjoint supports), $\norm{p_1} = \norm{n_2} > 0$, $\norm{p_2} = \norm{n_1} > 0$, and $Q_c(p_1, n_2) = Q_c(p_2, n_1) = Q_c(p_1+p_2, n_1+n_2) = 0$. Since $n_1, n_2 \in \mathcal{N}_3 \setminus \{0\}$ are entrywise nonnegative and $p_1, p_2 \in \mathcal{P}_3 \setminus \{0\}$ are nonzero PSD, both sums $n_1 + n_2$ and $p_1 + p_2$ are nonzero; hence each of $n_1$, $n_2$, and $n_1 + n_2$ attains $\angle(\cdot, \mathcal{P}_3) = \frac{3\pi}{4}$.
-Any $N \in \mathcal{N}_3 \setminus \{0\}$ attaining $\angle(N, \mathcal{P}_3) = \frac{3\pi}{4}$ must have zero diagonal and bipartite support graph: indeed, with Perron eigenvalue $\lambda_1 = 1$, if $n_+(N) = 1$ then $y_1 + y_2 \le 1$ gives $y_1^2 + y_2^2 < (y_1 + y_2)^2 \le 1$ when both $y_j > 0$, while if $n_-(N) = 1$ then equality $y_1^2/(1 + x_2^2 + y_1^2) = 1/2$ forces $y_1 = 1$ and $x_2 = 0$, so $\Tr(N) = 1 + 0 - 1 = 0$ (hence $\diag(N) = 0$) and $\Tr(N^3) = 1 + 0 - 1 = 0$ (hence $\supp(N)$ is triangle-free, i.e., bipartite on $3$ vertices).
+Any $N \in \mathcal{N}_3 \setminus \{0\}$ attaining $\angle(N, \mathcal{P}_3) = \frac{3\pi}{4}$ lies in $\mathcal{N}_3 \setminus \mathcal{P}_3$ and must have zero diagonal and bipartite support graph: indeed, with Perron eigenvalue $\lambda_1 = 1$, the possible nonzero inertia signatures $(n_+, n_-)$ with $n_+ + n_- \le 3$ and $n_- \ge 1$ are $(1, 2)$, $(2, 1)$, and $(1, 1)$. For $(1, 2)$, $y_1 + y_2 \le 1$ with $y_1, y_2 > 0$ gives $y_1^2 + y_2^2 < (y_1 + y_2)^2 \le 1$, so $\cos^2 < \frac{1}{2}$; for $(2, 1)$, $y_1 \le 1$ and $x_2 > 0$ give $y_1^2 < 1 + x_2^2$, so again $\cos^2 < \frac{1}{2}$. Thus $(n_+, n_-) = (1, 1)$ with $y_1 = 1$, giving eigenvalues $(1, 0, -1)$, whence $\Tr(N) = 0$ (so $\diag(N) = 0$) and $\Tr(N^3) = 0$ (so $\supp(N)$ is triangle-free, i.e., bipartite on $3$ vertices).
 A bipartite graph on $3$ vertices has at most $2$ edges. Since $n_1, n_2 \ne 0$ have disjoint supports and $\supp(n_1 + n_2) = \supp(n_1) \cup \supp(n_2)$ is bipartite on $3$ vertices, $n_1$ and $n_2$ must each be supported on a single edge sharing a common vertex, say $\{1, 2\}$ and $\{1, 3\}$.
 By~\cite[Proposition~2]{GoldbergShakedMonderer2014}, the unique PSD matrices attaining $\angle(\cdot, n_2) = \frac{3\pi}{4}$ and $\angle(\cdot, n_1) = \frac{3\pi}{4}$ are positive multiples of $(-n_2)_+ \propto (e_1 - e_3)(e_1 - e_3)^T$ and $(-n_1)_+ \propto (e_1 - e_2)(e_1 - e_2)^T$.
 Hence $p_1 = \mu_1 (e_1 - e_3)(e_1 - e_3)^T$ and $p_2 = \mu_2 (e_1 - e_2)(e_1 - e_2)^T$ with $\mu_1, \mu_2 > 0$ (since $\norm{p_1} = \norm{n_2} > 0$ and $\norm{p_2} = \norm{n_1} > 0$).
@@ -276,7 +276,7 @@ For self-containedness, we first recall the exact characterization of the furthe
 
 \begin{proposition}[{\cite[Proposition~2]{GoldbergShakedMonderer2014}}]
 \label{prop:furthest-psd}
-Let $A \in \Sn \setminus \Pn$ have spectral decomposition $A = A_+ - A_-$ with $A_+, A_- \in \Pn$, $\ip{A_+}{A_-} = 0$, and $A_- \ne 0$. Then $\angle(A, \Pn) = \angle(A, A_-) = \arccos(-\norm{A_-}/\norm{A}) \in (\frac{\pi}{2}, \pi)$, so
+Let $A \in \Sn \setminus \Pn$ have spectral decomposition $A = A_+ - A_-$ with $A_+, A_- \in \Pn$, $\ip{A_+}{A_-} = 0$, and $A_- \ne 0$. Then $\angle(A, \Pn) = \angle(A, A_-) = \arccos(-\norm{A_-}/\norm{A}) \in (\frac{\pi}{2}, \pi]$ (with $\angle(A, \Pn) < \pi$ whenever $A_+ \ne 0$, in particular for all $A \in \Nn \setminus \Pn$), so
 \begin{equation}
 \label{eq:spectral-cos2}
 \cos^2 \angle(A, \Pn) = \frac{\norm{A_-}^2}{\norm{A}^2} = \frac{\norm{A_-}^2}{\norm{A_+}^2 + \norm{A_-}^2}.
@@ -321,7 +321,7 @@ Now suppose $n_+ \le 2$ (setting $x_2 = 0$ if $n_+ = 1$), so $x_2 \in [0, 1]$ an
 (1 + x_2^2) - \sum_{j=1}^{n_-} y_j^2 \ge (1 + x_2^2) - y_1^2 - (1 + x_2 - y_1)^2 = 2(1 - y_1)(y_1 - x_2) \ge 0.
 \]
 \end{itemize}
-For $n \le 4$, every signature $(n_+, n_-)$ with $n_+ + n_- \le 4$ has either $n_+ \le 2$ or $n_- \le 1$, so $\gamma_n \le \frac{3\pi}{4}$; equality is attained by $K_2 \oplus 0_{n-2}$.
+For $n \le 4$, every signature $(n_+, n_-)$ with $n_+ + n_- \le 4$ has either $n_+ \le 2$ or $n_- \le 1$, so $\gamma_n \le \frac{3\pi}{4}$; equality is attained by the pair $(P_2 \oplus 0_{n-2}, \widetilde{N}_2 \oplus 0_{n-2})$.
 \end{proof}
 
 At $n = 5$, the unique inertia signature not covered by Lemma~\ref{lem:small-inertia} is $(n_+, n_-) = (3, 2)$. Goldberg and Shaked-Monderer~\cite[Section~4]{GoldbergShakedMonderer2014} noted that optimizing over Spector's~\cite{Spector2011} trace-zero SNIEP region is non-convex because of $\sum \lambda_i^3 \ge 0$. Our key observation is that a \emph{linear} Lagrangian combination of $\Tr(N) \ge 0$ and $\Tr(N^3) \ge 0$ over $\Q[\sqrt{5}]$ yields a sharp sum-of-nonnegative-factors certificate without ever needing SNIEP sufficiency.
@@ -561,7 +561,7 @@ For any $n \ge 27$, let $q_n$ be the largest prime satisfying $(q_n + 1)(q_n^3 +
 \[
 \limsup_{n \to \infty} n^{1/8}(\pi - \gamma_n) \le \lim_{n \to \infty} n^{1/8} \arcsin\!\left(\frac{\sqrt{2 q_n}}{q_n + 1}\right) = \sqrt{2}.
 \]
-For an explicit non-asymptotic bound valid for all $n \ge 27$: when $27 \le n \le 81$, taking $\tilde{q}_n = 2$ gives $(2+1)(2^3+1) = 27 \le n$ and $\tilde{q}_n = 2 > \frac{80^{1/4} - 1}{2} \ge \frac{(n-1)^{1/4} - 1}{2}$. When $n \ge 82$, let $M := \lfloor (n-1)^{1/4} - 1 \rfloor \ge 2$; then $(M+1)(M^3+1) \le (M+1)^4 \le n - 1 < n$. Setting $k := \lfloor M/2 \rfloor \ge 1$, Bertrand's postulate yields a prime $\tilde{q}_n$ with $k < \tilde{q}_n \le 2k \le M$, so $\tilde{q}_n \ge \lfloor M/2 \rfloor + 1 \ge \frac{M+1}{2} > \frac{(n-1)^{1/4} - 1}{2}$ and $n_{\tilde{q}_n} \le n$, whence $\pi - \gamma_n \le \pi - \gamma_{n_{\tilde{q}_n}} \le \arcsin\!\bigl(\sqrt{2\,\tilde{q}_n}/(\tilde{q}_n + 1)\bigr)$ (and note that since $q_n \ge \tilde{q}_n \ge 2$ and $\sqrt{2q}/(q+1)$ is strictly decreasing for $q \ge 1$, the bound holds a fortiori with $q_n$).
+For an explicit non-asymptotic bound valid for all $n \ge 27$: when $27 \le n \le 81$, taking $\tilde{q}_n = 2$ gives $(2+1)(2^3+1) = 27 \le n$ and $\tilde{q}_n = 2 > \frac{80^{1/4} - 1}{2} \ge \frac{(n-1)^{1/4} - 1}{2}$. When $n \ge 82$, let $M := \lfloor (n-1)^{1/4} - 1 \rfloor \ge 2$; then $(M+1)(M^3+1) \le (M+1)^4 \le n - 1 < n$. Setting $k := \lfloor M/2 \rfloor \ge 1$, Bertrand's postulate yields a prime $\tilde{q}_n$ with $k < \tilde{q}_n \le 2k \le M$, so $\tilde{q}_n \ge \lfloor M/2 \rfloor + 1 \ge \frac{M+1}{2} > \frac{(n-1)^{1/4} - 1}{2}$ and $n_{\tilde{q}_n} \le n$, whence $\pi - \gamma_n \le \pi - \gamma_{n_{\tilde{q}_n}} \le \arcsin\!\bigl(\sqrt{2\,\tilde{q}_n}/(\tilde{q}_n + 1)\bigr)$ (giving in particular the explicit bound $\pi - \gamma_n \le (2 + o(1)) n^{-1/8}$, and note that since $q_n \ge \tilde{q}_n \ge 2$ and $\sqrt{2q}/(q+1)$ is strictly decreasing for $q \ge 1$, the bound holds a fortiori with $q_n$).
 \end{proof}
 
 \section{Small-Dimension Landscape: \texorpdfstring{$n = 6$}{n=6} Ceiling and Weighted M\"obius Ladder \texorpdfstring{$M_8$}{M\_8}}
@@ -576,7 +576,7 @@ In dimension $n = 6$, the universal bound~\eqref{eq:finite-n-cos2} gives $\cos^2
 \[
 \gamma_6 = \theta_{\max}(\mathcal{P}_6 + \mathcal{N}_6) \le \arccos\!\left(-\sqrt{\frac{8}{15}}\right) \approx 0.76061820\,\pi.
 \]
-\item \textbf{Weighted M\"obius ladder $M_8(w)$.} For $w > 0$, let $M_8(w) := A(C_8) + w M_4 \in \mathcal{N}_8$ be the circulant adjacency matrix of the $8$-vertex M\"obius ladder (Wagner graph) with cycle edge weight $1$ and rung weight $w$. For $w \in (0, \sqrt{2})$,
+\item \textbf{Weighted M\"obius ladder $M_8(w)$.} For $w > 0$, let $R_8 \in \mathcal{N}_8$ be the antipodal rung matching matrix with entries $(R_8)_{ij} = 1$ if $i - j \equiv 4 \pmod{8}$ and $0$ otherwise, and let $M_8(w) := A(C_8) + w R_8 \in \mathcal{N}_8$ be the circulant adjacency matrix of the $8$-vertex M\"obius ladder (Wagner graph) with cycle edge weight $1$ and rung weight $w$. For $w \in (0, \sqrt{2})$,
 \[
 \cos^2 \angle\bigl(M_8(w), (-M_8(w))_+\bigr) = \frac{(2 - w)^2 + 2(\sqrt{2} + w)^2}{8(2 + w^2)}.
 \]
@@ -646,7 +646,7 @@ $\infty$ & $\pi - \gamma_n \in \bigl[\frac{2}{3^{3/8}}-o(1),\, \sqrt{2}+o(1)\big
 \section{Formal Verification and Reproducibility}
 \label{sec:verification}
 
-To maximize auditability while maintaining strict honesty regarding formalization scope, our results are backed by a three-layer public MIT-licensed artifact repository (\url{https://github.com/lluiseriksson/copositive-cone-angles}, tag \texttt{v1.2.0}):
+To maximize auditability while maintaining strict honesty regarding formalization scope, our results are backed by a three-layer public MIT-licensed artifact repository (\url{https://github.com/lluiseriksson/copositive-cone-angles}, tag \texttt{v1.3.0}):
 
 \begin{enumerate}[leftmargin=2em,itemsep=3pt]
 \item \textbf{Layer 1 (Zero-Float Exact Algebraic Verifier, \texttt{python/verify\_zero\_float.py}).}
@@ -726,7 +726,7 @@ Linear Algebra and its Applications \textbf{437} (2012), 1538--1547.
 \bibitem{HiriartUrrutySeeger2010}
 J.-B.~Hiriart-Urruty and A.~Seeger,
 \emph{A variational approach to copositive matrices},
-SIAM Review \textbf{52} (2010), 593--622.
+SIAM Review \textbf{52} (2010), no.~4, 593--629.
 
 \bibitem{IusemSeeger2005}
 A.~N.~Iusem and A.~Seeger,
